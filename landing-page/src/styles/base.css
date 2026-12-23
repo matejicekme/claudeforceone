@@ -295,8 +295,51 @@ a {
 .navigation a:hover {
   text-decoration: underline;
 }
-.navigation a:focus-visible {
+.navigation :focus-visible {
   outline-offset: -4px;
+}
+.navigation-bouton {
+  display: none;
+}
+/* Sous cette largeur, les six liens ne tiennent plus sur une ligne. */
+@media (max-width: 700px) {
+  .navigation-bouton {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 11px max(5vw, 16px);
+    border: 0;
+    background: none;
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .navigation-bouton path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+  }
+  .navigation-piste {
+    display: none;
+  }
+  .navigation-piste.ouverte {
+    position: absolute;
+    inset: 100% 0 auto;
+    display: grid;
+    max-height: calc(100svh - 46px);
+    padding: 0 0 8px;
+    overflow-y: auto;
+    background: var(--violet);
+    box-shadow: 0 12px 24px rgb(13 11 28 / 0.35);
+  }
+  .navigation-piste a {
+    padding: 12px max(5vw, 16px);
+    border-top: 1px solid rgb(255 255 255 / 0.2);
+    font-size: 18px;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
