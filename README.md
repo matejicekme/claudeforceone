@@ -1,0 +1,25 @@
+# Claude Force ONE
+
+Un avion RC de voltige de 1600 mm d'envergure, à imprimer en 3D.
+
+**[Voir le site](https://matejicekme.github.io/claudeforceone/)** : démarche, chiffres, liste des pièces et notice d'assemblage animée.
+
+![Vue 3D de l'avion](landing-page/src/assets/avion/iso.webp)
+
+> **L'avion n'a été ni imprimé, ni testé en vol au 23 décembre 2026.** Les chiffres sont des estimations. Une personne qualifiée doit le vérifier avant le premier vol.
+
+## Contenu
+
+| Dossier | Contenu |
+|---|---|
+| [`3MF/`](3MF) | Fichiers à imprimer, classés par matière (PLA Aero, PETG, TPU), et préréglages Bambu Studio |
+| [`instructions/`](instructions) | Manuel de montage en HTML, à télécharger puis à ouvrir dans un navigateur |
+| [`landing-page/`](landing-page) | Code du site (React, TypeScript, Vite, three.js) |
+
+Avant d'imprimer, lire la [notice d'impression (PDF)](3MF/LIRE_EN_PREMIER_Notice_impression.pdf).
+
+## Site
+
+Chaque push sur `main` teste le site puis le publie sur GitHub Pages. Pour le lancer en local, voir le [README du site](landing-page/README.md).
+
+Projet personnel, non affilié à Anthropic.
