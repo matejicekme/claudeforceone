@@ -1,0 +1,312 @@
+@font-face {
+  font-family: Poppins;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/polices/poppins-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: Poppins;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../assets/polices/poppins-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: Poppins;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../assets/polices/poppins-latin-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: Poppins;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../assets/polices/poppins-latin-700-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: Graduate;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/polices/graduate-latin-400-normal.woff2') format('woff2');
+}
+
+/* Couleurs relevées dans les planches de stickers. */
+:root {
+  color-scheme: light;
+  --rouge: #d8344f;
+  --rouge-fonce: #b3213b;
+  --violet: #6644b5;
+  --or: #f5b731;
+  --menthe: #3fbfa6;
+  --nuit: #23264a;
+  /* --demontage va de 0 à 1 avec le défilement de l'accueil. */
+  --fond-accueil: color-mix(in srgb, #0d0b1c calc(var(--demontage, 0) * 100%), var(--violet));
+
+  --fond: #ffffff;
+  --fond-2: #f3f1f8;
+  --encre: #23264a;
+  --encre-2: #555a7d;
+  --trait: #d9d6e6;
+  --lien: #5a38ac;
+  --alerte-fond: #fdecef;
+  --alerte-encre: #9d1a33;
+  --titre: 'Graduate', 'Rockwell', serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --fond: #191b35;
+    --fond-2: #23264a;
+    --encre: #f4f2fb;
+    --encre-2: #b9bbd6;
+    --trait: #3d4170;
+    --lien: #c3b0f5;
+    --alerte-fond: #45203a;
+    --alerte-encre: #ffb3c0;
+  }
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --fond: #191b35;
+  --fond-2: #23264a;
+  --encre: #f4f2fb;
+  --encre-2: #b9bbd6;
+  --trait: #3d4170;
+  --lien: #c3b0f5;
+  --alerte-fond: #45203a;
+  --alerte-encre: #ffb3c0;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  scroll-padding-top: 72px;
+}
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--encre);
+  font: 16px/1.55 Poppins, system-ui, sans-serif;
+  overflow-x: clip;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+[hidden] {
+  display: none !important;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+figure {
+  margin: 0;
+  padding: 0;
+}
+ul,
+ol {
+  list-style: none;
+}
+h2 {
+  font: 400 clamp(30px, 4.4vw, 50px) / 1.08 var(--titre);
+  text-wrap: balance;
+}
+h3 {
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 600;
+}
+a {
+  color: var(--lien);
+  text-underline-offset: 3px;
+}
+:focus-visible {
+  outline: 3px solid var(--or);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.bande {
+  padding: clamp(44px, 6vw, 88px) max(5vw, 16px);
+}
+.contenu {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+.chapeau {
+  max-width: 64ch;
+  margin-top: 14px;
+  font-size: 17px;
+}
+.evitement {
+  position: absolute;
+  left: -999px;
+  z-index: 10;
+  background: var(--fond);
+  padding: 12px 16px;
+}
+.evitement:focus {
+  left: 8px;
+  top: 8px;
+}
+.invisible {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 8px 20px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  font: 600 16px/1.2 Poppins, system-ui, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+.bouton.plein {
+  background: var(--or);
+  color: var(--nuit);
+}
+.bouton.blanc {
+  background: #fff;
+  color: var(--nuit);
+}
+.bouton.discret {
+  background: transparent;
+  border-color: var(--trait);
+  color: var(--encre);
+  padding-inline: 14px;
+  font-weight: 500;
+}
+.bouton[aria-pressed='true'] {
+  background: var(--violet);
+  border-color: var(--violet);
+  color: #fff;
+}
+.bouton:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.confirmation {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.case {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 44px;
+  padding-block: 9px;
+  cursor: pointer;
+}
+.case input {
+  appearance: none;
+  flex: none;
+  width: 26px;
+  height: 26px;
+  margin: 0;
+  border: 2px solid var(--encre-2);
+  border-radius: 6px;
+  background: var(--fond);
+  cursor: pointer;
+}
+.case input:checked {
+  border-color: var(--menthe);
+  background: var(--menthe)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.500 10 17.500 19 7' fill='none' stroke='%2323264a' stroke-width='3.500'/%3E%3C/svg%3E")
+    center / 100%;
+}
+
+.progression {
+  display: grid;
+  gap: 6px;
+  flex: 1 1 200px;
+}
+.progression progress {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 10px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--trait);
+  overflow: hidden;
+}
+.progression progress::-webkit-progress-bar {
+  background: var(--trait);
+}
+.progression progress::-webkit-progress-value {
+  background: var(--menthe);
+}
+.progression progress::-moz-progress-bar {
+  background: var(--menthe);
+}
+.alerte {
+  margin-block: 12px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: var(--alerte-fond);
+  color: var(--alerte-encre);
+}
+
+.navigation {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--violet);
+  transition: background-color 0.5s ease-out;
+}
+:root:has(.accueil[data-acte='noir']) .navigation {
+  background: #0d0b1c;
+}
+.navigation-piste {
+  display: flex;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: max(calc(5vw - 14px), 2px);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.navigation a {
+  flex: none;
+  padding: 11px 14px;
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+}
+.navigation a:hover {
+  text-decoration: underline;
+}
+.navigation a:focus-visible {
+  outline-offset: -4px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+@media print {
+  .navigation,
+  .tableau-de-bord {
+    display: none;
+  }
+}

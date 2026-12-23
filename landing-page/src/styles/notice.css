@@ -1,0 +1,391 @@
+.notice {
+  background: var(--fond-2);
+}
+.notice-tete {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: 24px 48px;
+  align-items: center;
+}
+.garde {
+  max-width: 64ch;
+  margin-top: 22px;
+  padding: 18px 20px;
+  border-radius: 12px;
+  background: var(--rouge-fonce);
+  color: #fff;
+}
+.garde h3 {
+  margin-bottom: 6px;
+}
+
+.outils {
+  margin-top: 40px;
+}
+.outils ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+  gap: 0 32px;
+  margin-top: 8px;
+}
+.outils li {
+  border-bottom: 1px solid var(--trait);
+}
+.outils .case {
+  display: flex;
+}
+
+.preparation {
+  margin-top: 44px;
+}
+.preparation ol {
+  columns: 2 380px;
+  column-gap: 16px;
+}
+.preparation .fiche {
+  break-inside: avoid;
+}
+.montage-titre {
+  margin: 48px 0 0;
+}
+
+.chapitres {
+  scroll-margin-top: 60px;
+}
+.notice-corps {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: 24px clamp(24px, 4vw, 56px);
+  align-items: start;
+  margin-top: 20px;
+}
+.tableau-de-bord {
+  position: sticky;
+  top: 72px;
+  display: grid;
+  gap: 16px;
+}
+.tableau-de-bord-actions {
+  display: grid;
+  gap: 10px;
+}
+.tableau-de-bord nav a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-block: 9px;
+  border-bottom: 1px solid var(--trait);
+  color: var(--encre);
+  text-decoration: none;
+  line-height: 1.3;
+}
+.tableau-de-bord nav a:hover span {
+  text-decoration: underline;
+}
+.tableau-de-bord nav small {
+  flex: none;
+  font-size: 14px;
+  color: var(--encre-2);
+  font-variant-numeric: tabular-nums;
+}
+.tableau-de-bord nav a[aria-current] {
+  font-weight: 700;
+  color: var(--lien);
+}
+.tableau-de-bord nav .finie small {
+  padding-inline: 8px;
+  border-radius: 6px;
+  background: var(--menthe);
+  color: var(--nuit);
+}
+
+.chapitres > section + section {
+  margin-top: 44px;
+}
+.titre-chapitre {
+  font: 400 clamp(24px, 3vw, 32px) / 1.15 var(--titre);
+  margin-bottom: 14px;
+}
+.titre-chapitre small {
+  font: 400 15px/1.3 Poppins, system-ui, sans-serif;
+  color: var(--encre-2);
+}
+.fiche {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 16px;
+  margin-bottom: 14px;
+  padding: 20px 22px 10px 16px;
+  border-radius: 12px;
+  background: var(--fond);
+  scroll-margin-top: 72px;
+}
+.fiche .numero {
+  text-align: center;
+  font: 400 40px/1 var(--titre);
+  color: var(--lien);
+}
+.fiche.securite .numero {
+  color: var(--rouge);
+}
+.fiche h4 {
+  display: inline;
+  margin-right: 10px;
+  font-size: 20px;
+  line-height: 1.3;
+}
+.etiquette {
+  display: inline-block;
+  padding: 1px 10px;
+  border-radius: 6px;
+  background: var(--rouge-fonce);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+/* Une phrase par ligne : on retrouve sa place en relevant les yeux de l'avion. */
+.fiche p {
+  max-width: 66ch;
+  margin-top: 8px;
+  font-size: 17px;
+}
+.fiche p span {
+  display: block;
+  margin-bottom: 5px;
+}
+.fiche .case {
+  margin-top: 4px;
+  padding-right: 24px;
+  font-weight: 600;
+}
+.fiche.faite .numero {
+  color: var(--encre-2);
+}
+.pas-a-pas {
+  display: flex;
+  gap: 12px;
+}
+.pas-a-pas .bouton {
+  flex: 1;
+  min-height: 56px;
+}
+
+.fiche-pieces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--trait);
+  color: var(--encre-2);
+  font-size: 15px;
+}
+.fiche-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 16px;
+  margin-bottom: 4px;
+}
+
+/* Lecteur 3D : fond or dans les deux thèmes, le modèle est clair et ses arêtes sont sombres. */
+.animation {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: min(56svh, 540px);
+  margin-bottom: 24px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f8c95f;
+  color: var(--nuit);
+}
+.animation canvas {
+  flex: 1;
+  display: block;
+  width: 100%;
+  min-height: 0;
+  cursor: grab;
+}
+.animation canvas:active {
+  cursor: grabbing;
+}
+.animation-geste {
+  position: absolute;
+  left: 18px;
+  top: 14px;
+  max-width: calc(100% - 36px);
+  padding-inline: 4px;
+  border-radius: 4px;
+  background: rgb(248 201 95 / 88%);
+  font-weight: 600;
+  pointer-events: none;
+}
+.animation-geste small {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+}
+.animation-attente {
+  position: absolute;
+  inset: 42% 0 auto;
+  text-align: center;
+}
+.animation-absente {
+  margin-bottom: 20px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  background: var(--fond);
+}
+.animation-commandes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  padding: 8px 14px 14px;
+}
+.animation-commandes :is(button, select) {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 2px solid var(--nuit);
+  border-radius: 8px;
+  background: var(--nuit);
+  color: #fff;
+  font: 600 15px/1 Poppins, system-ui, sans-serif;
+  cursor: pointer;
+}
+.animation-commandes button:first-child {
+  min-width: 98px;
+}
+.animation-commandes :is(select, .secondaire) {
+  background: transparent;
+  color: var(--nuit);
+}
+.animation-commandes .secondaire[aria-pressed='true'] {
+  background: var(--violet);
+  border-color: var(--violet);
+  color: #fff;
+}
+.animation-commandes input {
+  flex: 1 1 140px;
+  height: 44px;
+  margin: 0;
+  accent-color: var(--rouge-fonce);
+}
+.animation :focus-visible {
+  outline-color: var(--violet);
+}
+
+@media (max-width: 860px) {
+  .notice-tete {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* En bloc et non en grille : la barre de boutons reste collée sur toute la notice. */
+  .notice-corps {
+    display: block;
+    margin-top: 32px;
+    scroll-margin-top: 46px;
+  }
+  /* Avec l'animation, c'est la scène qui reste à l'écran pendant qu'on lit la consigne. */
+  .notice-corps.animee .tableau-de-bord-actions {
+    position: static;
+    padding-block: 10px 0;
+    border: 0;
+  }
+  .animation {
+    position: sticky;
+    top: 46px;
+    z-index: 2;
+    height: 46svh;
+    margin: 0 calc(-1 * max(5vw, 16px)) 18px;
+    border-radius: 0;
+  }
+  .animation-geste {
+    left: 10px;
+    top: 8px;
+    max-width: calc(100% - 20px);
+    font-size: 15px;
+    line-height: 1.3;
+  }
+  .animation-commandes {
+    gap: 6px;
+    padding: 4px 10px 8px;
+  }
+  .animation-commandes :is(button, select) {
+    padding-inline: 10px;
+    font-size: 14px;
+  }
+  .animation-commandes button:first-child {
+    min-width: 84px;
+  }
+  .pas-a-pas {
+    position: sticky;
+    bottom: 0;
+    z-index: 3;
+    margin-inline: calc(-1 * max(5vw, 16px));
+    padding: 8px max(5vw, 16px);
+    background: var(--fond-2);
+  }
+  .tableau-de-bord {
+    display: contents;
+  }
+  .animee .chapitres {
+    scroll-margin-top: 46px;
+    margin-top: 16px;
+  }
+  .tableau-de-bord nav {
+    margin-top: 12px;
+  }
+  .tableau-de-bord-actions {
+    position: sticky;
+    top: 46px;
+    z-index: 3;
+    grid-template-columns: minmax(0, 1fr) auto;
+    margin: 4px calc(-1 * max(5vw, 16px)) 20px;
+    padding: 10px max(5vw, 16px);
+    background: var(--fond-2);
+    border-bottom: 2px solid var(--trait);
+  }
+  .tableau-de-bord .bouton {
+    padding-inline: 12px;
+    font-size: 15px;
+  }
+  .tableau-de-bord nav {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .tableau-de-bord nav a {
+    flex: none;
+    align-items: center;
+    min-height: 44px;
+    padding: 6px 12px;
+    border: 1px solid var(--trait);
+    border-radius: 8px;
+    background: var(--fond);
+    font-size: 15px;
+  }
+  .remise-a-zero {
+    display: none;
+  }
+  .chapitres > section,
+  .fiche {
+    scroll-margin-top: 126px;
+  }
+  .fiche {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+    padding: 16px 16px 6px;
+  }
+  .fiche .numero {
+    text-align: left;
+    font-size: 32px;
+  }
+}
+
+/* Une seule section visible à la fois : pas d'écart hérité des sections cachées. */
+.animee .chapitres > section {
+  margin-top: 0;
+}

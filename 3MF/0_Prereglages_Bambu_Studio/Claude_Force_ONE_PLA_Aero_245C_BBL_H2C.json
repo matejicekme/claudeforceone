@@ -1,0 +1,49 @@
+{
+    "type": "filament",
+    "name": "Claude Force ONE PLA Aero 245C @BBL H2C",
+    "from": "User",
+    "inherits": "Bambu PLA Aero @BBL H2C 0.4 nozzle",
+    "version": "02.09.00.89",
+    "filament_settings_id": [
+        "Claude Force ONE PLA Aero 245C @BBL H2C"
+    ],
+    "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive E3D High Flow"
+    ],
+    "nozzle_temperature": [
+        "245",
+        "245",
+        "245"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "255",
+        "255",
+        "255"
+    ],
+    "filament_flow_ratio": [
+        "0.6",
+        "0.6",
+        "0.6"
+    ],
+    "fan_min_speed": [
+        "20"
+    ],
+    "fan_max_speed": [
+        "30"
+    ],
+    "overhang_fan_speed": [
+        "30"
+    ],
+    "filament_retraction_length": [
+        "0.2",
+        "0.2",
+        "0.2"
+    ],
+    "filament_z_hop": [
+        "0",
+        "0",
+        "0"
+    ]
+}

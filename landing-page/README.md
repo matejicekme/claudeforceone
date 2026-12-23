@@ -1,0 +1,41 @@
+# Claude Force ONE
+
+Page de présentation d'un avion RC de voltige de 1600 mm à imprimer en 3D : démarche, chiffres, fabrication, liste des pièces et notice d'assemblage.
+React, TypeScript et Vite. three.js pour l'accueil, chargé à part.
+
+L'avion n'a été ni imprimé, ni testé en vol. Les chiffres sont des estimations.
+
+## Commandes
+
+```sh
+npm install
+npm run dev              # serveur local
+npm run lint             # oxlint, sans avertissement toléré
+npm test                 # compare la page au JSON d'origine, mot pour mot
+npm run build            # site statique dans dist/
+npm run build:autonome   # un seul fichier HTML dans dist-autonome/, lisible hors ligne
+npm run notice           # regénère src/data/notice.json depuis source/
+npm run manuel -- m.html # extrait les pièces 3D du manuel de montage
+npm run modele           # regénère src/assets/modele/avion.bin depuis source/
+```
+
+## Organisation
+
+- `source/notice_build_it.json` : export du modèle 3D, à remplacer quand la notice change, puis `npm run notice`.
+- `src/data/` : tout le contenu. `notice.json` est généré, le reste s'édite à la main.
+- `src/sections/` : une section de la page par fichier.
+- `src/atelier/` : les animations de la notice. `lecteur.ts` joue `gestes.json` (poses, issu de la source) sur `pieces.json`, avec les points de vue de `vues.ts`.
+- `src/scene/` : le film d'accueil en 3D. Durées, vues et lumières sont en tête de `revelation.ts`.
+- `src/components/`, `src/hooks/`, `src/lib/` : briques communes.
+- `src/assets/` : vues du modèle détourées, stickers découpés dans les planches SVG, polices.
+
+Le défilement démonte l'avion : la scène reste collée pendant la hauteur de `.course` (`src/styles/sections.css`).
+L'accueil passe à l'image fixe sans WebGL, ou si le visiteur demande moins d'animations. Le film ne se joue pas quand on arrive par un lien vers une section.
+
+Un nouvel achat dans la source doit être rangé dans une boutique (`src/data/achats.ts`) : le test échoue sinon.
+Les cases cochées vivent dans le `localStorage`, sous des clés `claude-force-one.*.v1`, avec un identifiant tiré du titre.
+
+`base: './'` : le dossier `dist/` se pose tel quel à la racine d'un domaine ou dans un sous-dossier.
+
+Polices Poppins et Graduate sous licence SIL OFL, licences dans `src/assets/polices/`.
+Projet personnel, non affilié à Anthropic.

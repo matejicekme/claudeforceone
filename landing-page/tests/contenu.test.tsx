@@ -1,0 +1,139 @@
+import { existsSync, readFileSync } from 'node:fs'
+import { renderToString } from 'react-dom/server'
+import { beforeAll, describe, expect, it } from 'vitest'
+import { App } from '../src/App.tsx'
+import { deroule, gestes, piecesEtape, pieces } from '../src/atelier/deroule.ts'
+import { vues } from '../src/atelier/vues.ts'
+import { phases, titresSecurite } from '../src/data/notice.ts'
+import { fichiers, github } from '../src/data/projet.ts'
+import { decouperLiens, phrases } from '../src/lib/texte.ts'
+
+interface Source {
+  before: { title: string; note: string }[]
+  steps: { title: string; note: string }[]
+  tools: string[]
+  buy: { name: string; note?: string; count?: number }[]
+}
+
+// Le test part du fichier d'origine, pas de src/data/notice.json : un import oublié se voit.
+const source = JSON.parse(readFileSync('source/notice_build_it.json', 'utf8')) as Source
+
+let page: Document
+
+beforeAll(() => {
+  page = new DOMParser().parseFromString(renderToString(<App />), 'text/html')
+})
+
+const texte = (element: Element | null | undefined) => element?.textContent ?? ''
+
+describe('notice', () => {
+  it('affiche toutes les étapes, dans l’ordre et mot pour mot', () => {
+    expect(source.steps.length).toBeGreaterThan(0)
+    source.steps.forEach(({ title, note }, index) => {
+      const fiche = page.getElementById(`etape-${index + 1}`)
+      expect(texte(fiche?.querySelector('h4'))).toBe(title)
+      expect(texte(fiche?.querySelector('p'))).toBe(note)
+    })
+  })
+
+  it('affiche toute la préparation mot pour mot', () => {
+    source.before.forEach(({ title, note }, index) => {
+      const fiche = page.getElementById(`preparation-${index + 1}`)
+      expect(texte(fiche?.querySelector('h4'))).toBe(title)
+      expect(texte(fiche?.querySelector('p'))).toBe(note)
+    })
+  })
+
+  it('affiche tous les outils', () => {
+    const outils = [...page.querySelectorAll('.outils li')].map(texte)
+    expect(outils).toEqual(source.tools)
+  })
+
+  it('ne signale en sécurité que des fiches qui existent', () => {
+    const titres = [...source.before, ...source.steps].map(({ title }) => title)
+    for (const titre of titresSecurite) expect(titres).toContain(titre)
+    expect(page.querySelectorAll('.etiquette')).toHaveLength(titresSecurite.length)
+  })
+
+  it('range chaque étape dans une phase et une seule', () => {
+    const rangees = phases.flatMap(({ de, a }) => Array.from({ length: a - de + 1 }, (_, i) => de + i))
+    expect(rangees).toEqual(source.steps.map((_, index) => index + 1))
+  })
+})
+
+describe('animations', () => {
+  it('ont un geste et un point de vue pour chaque étape', () => {
+    expect(gestes).toHaveLength(source.steps.length)
+    expect(Object.keys(vues)).toEqual(source.steps.map(({ title }) => title))
+  })
+
+  it('ne citent que des pièces du modèle, et les posent toutes', () => {
+    const connues = new Set(pieces.map(({ id }) => id))
+    const citees = gestes.flatMap(({ poses, montre = [] }) => [...poses.flatMap((p) => [...p.pieces, p.sur]), ...montre])
+    for (const id of citees) expect(connues, id).toContain(id)
+    expect(deroule.at(-1)?.montees.size).toBe(pieces.length)
+  })
+
+  it('affichent les pièces de l’étape', () => {
+    expect(piecesEtape(2)).toEqual(['Anneau écrous moteur'])
+  })
+})
+
+describe('achats', () => {
+  it('affiche chaque article une fois, avec sa note et ses liens', () => {
+    const lignes = [...page.querySelectorAll('.groupe:not(.complements) li')]
+    expect(lignes).toHaveLength(source.buy.length)
+
+    for (const { name, note = '' } of source.buy) {
+      const trouvees = lignes.filter((ligne) => texte(ligne.querySelector('label')) === name)
+      expect(trouvees, name).toHaveLength(1)
+
+      const paragraphe = trouvees[0].querySelector('p')
+      const attendu = decouperLiens(note)
+      expect(texte(paragraphe), name).toBe(attendu.map((f) => (f.type === 'lien' ? f.site : f.valeur)).join(''))
+
+      const liens = [...trouvees[0].querySelectorAll('a')].map((lien) => lien.getAttribute('href'))
+      const urls = (note.match(/https?:\/\/\S+/g) ?? []).map((url) => url.replace(/\.$/, ''))
+      expect(liens, name).toEqual(urls)
+    }
+  })
+
+  it('affiche chaque quantité connue de la source', () => {
+    for (const { name, count } of source.buy) {
+      if (!count) continue
+      const ligne = [...page.querySelectorAll('.groupe li')].find((li) => texte(li.querySelector('label')) === name)
+      const attendue = name === 'Goupilles bêta de rechange' ? '4 en tout' : String(count)
+      expect(texte(ligne?.querySelector('.quantite')), name).toContain(attendue)
+    }
+  })
+})
+
+describe('page', () => {
+  it('n’a ni identifiant en double, ni ancre cassée', () => {
+    const ids = [...page.querySelectorAll('[id]')].map(({ id }) => id)
+    expect(new Set(ids).size).toBe(ids.length)
+    for (const lien of page.querySelectorAll('a[href^="#"]')) {
+      expect(ids).toContain(lien.getAttribute('href')?.slice(1))
+    }
+  })
+
+  it('renvoie vers GitHub, et vers des fichiers qui existent dans le dépôt', () => {
+    const liens = [...page.querySelectorAll('a')].map((lien) => lien.getAttribute('href'))
+    for (const url of Object.values(github)) expect(liens).toContain(url)
+    for (const chemin of Object.values(fichiers)) expect(existsSync(`../${chemin}`), chemin).toBe(true)
+  })
+
+  it('dit que l’avion n’a pas volé et n’est pas affilié', () => {
+    const contenu = texte(page.body)
+    expect(contenu).toContain('Ni imprimé, ni testé en vol')
+    expect(contenu).toContain('personne qualifiée')
+    expect(contenu).toContain('non affilié à Anthropic')
+    expect(contenu).not.toContain(String.fromCharCode(0x2014))
+  })
+})
+
+describe('texte', () => {
+  it('découpe les phrases sans perdre de caractère', () => {
+    for (const { note } of source.steps) expect(phrases(note).join('')).toBe(note)
+  })
+})

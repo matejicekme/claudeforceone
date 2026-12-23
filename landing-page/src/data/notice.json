@@ -1,0 +1,434 @@
+{
+  "preparation": [
+    {
+      "titre": "Se repérer : droite et gauche",
+      "texte": "Droite et gauche sont celles du pilote, assis dans l'avion, partout : étapes, stickers et radio. Seule exception, le nom de certains fichiers : la fin _r désigne le côté gauche et _l le côté droit."
+    },
+    {
+      "titre": "Sécher et charger le PLA Aero",
+      "texte": "Sécher 8 h à 55 °C. Pour une impression de plus de 4 h, garder la bobine au sec, en boîte fermée avec dessiccant. L'alimenter par le porte-bobine arrière, pas par l'AMS : ce fil souple peut y patiner. Avant l'envoi, décocher la calibration dynamique du débit."
+    },
+    {
+      "titre": "Imprimer un cube d'essai et le peser",
+      "texte": "Avant les grandes pièces : un cube ou une tranche d'aile, à 245 °C et débit 0,6. Masse divisée par volume de matière : environ 0,73 g/cm³ attendus. Plus lourd, l'avion prend du poids : ajuster température et débit, puis refaire l'essai."
+    },
+    {
+      "titre": "Régler le PLA Aero et le trancheur",
+      "texte": "245 °C et débit 0,6 : la paroi pèse environ 0,73 g/cm³. Ailes, gouvernes et fuselage : 1 paroi, 0 couche pleine dessus et dessous, remplissage gyroïde. Supports activés seulement pour gouvernes, carénages et trappes. Peser le premier panneau d'aile intérieur : environ 105 g attendus."
+    },
+    {
+      "titre": "Imprimer les pneus en TPU 95A",
+      "texte": "Une bobine de TPU sur le porte-bobine externe, pas dans l'AMS, sauf TPU prévu pour. Le sécher selon sa fiche. Profil TPU 95A de Bambu Studio, lentement, 2 parois et 12 % de gyroïde pour les roues, 3 parois et 25 % pour la roulette. Le pneu doit s'écraser de quelques millimètres sous le pouce : trop dur, il transmet le choc au fuselage."
+    },
+    {
+      "titre": "Régler le PETG des pièces de force",
+      "texte": "PETG sec, parois et remplissage indiqués par pièce, couchées comme sur le plateau proposé : les couches y suivent l'effort. Couple de train à 60 % de remplissage : le calcul suppose une bonne adhésion entre couches. Plier une pièce ratée à la main : si elle se fend net entre les couches, monter la température et recommencer."
+    },
+    {
+      "titre": "Essayer les achats sur une pièce test",
+      "texte": "Imprimer une trappe de servo et une nervure. Vérifier les trous du servo, les tubes de 20 et 10 mm et les écrous M4 avant de lancer les ailes."
+    },
+    {
+      "titre": "Éprouver la clé d'aile",
+      "texte": "Lunettes de protection. Tube de 20 mm sur deux appuis écartés de 90 cm, à quelques centimètres du sol. Suspendre 27 kg au milieu par une sangle large : c'est environ l'effort d'aile à 8 g. Il plie de 1 à 2 cm. Il doit revenir droit, sans craquement ni fissure. Au moindre doute, ne pas l'utiliser."
+    },
+    {
+      "titre": "Vérifier le moteur reçu",
+      "texte": "Son plan n'est pas publié. Le support accepte des vis M3 sur 19 à 29 mm d'entraxe. Mesurer la longueur et l'axe, puis contrôler que le cône dépasse du capot."
+    },
+    {
+      "titre": "Mesurer la prise XT90-S",
+      "texte": "Le logement fait 21,4 × 10,8 mm. Comparer avec la prise reçue avant d'imprimer le support, et corriger ses deux cotes si besoin."
+    }
+  ],
+  "etapes": [
+    {
+      "titre": "Couper les tubes et joncs carbone",
+      "texte": "Disque diamant ou scie fine, masque FFP2 et aspiration : la poussière de carbone est nocive. Couper aux longueurs de la liste, plus 12 pions de 22 mm dans du jonc de 4 mm. Dégraisser et poncer au grain 120 les zones collées."
+    },
+    {
+      "titre": "Coller l'anneau écrous dans le nez",
+      "texte": "Coller d'abord 4 écrous freinés M4 dans l'anneau, une pointe de cyano sur les pans seulement. Puis l'anneau par l'arrière du tronçon, époxy sur tout le tour. Le serrer avec les 4 vis M4 et leurs entretoises pendant la prise."
+    },
+    {
+      "titre": "Visser le moteur sur son support",
+      "texte": "Sur établi : vis M3 et rondelles larges par l'arrière, frein filet moyen, sans toucher le bobinage. Puis 4 entretoises alu dans le nez, et 4 vis M4 × 30 avec rondelles, serrées à 0,5 N·m. Le métal doit porter, pas le PLA."
+    },
+    {
+      "titre": "Poser les gâches avant de la verrière",
+      "texte": "Une gâche de chaque côté, l'ouverture vers l'arrière, contre le bord de l'ouverture. Époxy sous la patte, puis vis M3 × 20 avec rondelle large dessous et écrou freiné. La vis tient même si la colle lâche."
+    },
+    {
+      "titre": "Coller le couple et la cale de train",
+      "texte": "Il porte les chocs du train jusqu'aux vis des ailes. 4 écrous nylon M2,5 dans leurs logements, une goutte de cyano sur les pans. Enfiler le couple par l'avant du tronçon, époxy sur le fond et les flancs. Puis la cale par-dessous, époxy vers le couple. Aligner avec les 4 vis nylon et le tube d'aile de 20 mm le temps de la prise, puis les retirer."
+    },
+    {
+      "titre": "Coller les ancrages arrière du verrou",
+      "texte": "L'ancrage entre dans l'encoche du longeron, sa semelle passe dessous. Époxy sur toutes les faces. Visser ensuite la vis à œil avec un écrou et une rondelle dessus, un écrou freiné dessous. Œil en travers, trou à 16,7 mm au-dessus de l'ancrage."
+    },
+    {
+      "titre": "Coller la prise d'armement",
+      "texte": "Souder d'abord deux fils 10 AWG rouges de 50 cm sur la prise XT90-S femelle, gaine sur chaque soudure. Dépolir la prise, l'enfoncer jusqu'à la butée, époxy par les trous. Coller ensuite la semelle contre la paroi."
+    },
+    {
+      "titre": "Assembler les tronçons du fuselage",
+      "texte": "4 pions carbone par joint, époxy 30 min. Coller un joint à la fois, sur une table plane, et contrôler l'alignement à la règle avant la prise. Rentrer d'abord les rallonges des servos de queue."
+    },
+    {
+      "titre": "Équiper la verrière",
+      "texte": "Coller à l'époxy les 2 boîtiers dans leurs fenêtres, au ras de la peau, et les 2 crochets sur leurs semelles, langue vers l'avant. Coller un joint mousse de 1,5 mm sur les longerons, pas sur les ancrages. Essai à blanc : les yeux passent sans frotter."
+    },
+    {
+      "titre": "Coller les stickers du fuselage",
+      "texte": "Surface dégraissée, lissée au grain 240. Chaque sticker est une seule pièce sur film blanc : mouiller à l'eau savonneuse, placer, chasser l'eau à la raclette. Le plan de pose donne la position. Capot et verrière se décorent à part. Rien sur la fiche d'armement, les joints et les vis."
+    },
+    {
+      "titre": "Planter la dérive sur son tube",
+      "texte": "Coller le tube, puis descendre la dérive tout droit dans sa fente. D'équerre avec le stabilisateur, 30 min sans bouger."
+    },
+    {
+      "titre": "Articuler stabilisateur et profondeur",
+      "texte": "Charnières à axe : 3 par côté. Couper les tiges : 17 mm depuis l'axe côté gouverne, et côté fixe à la profondeur mesurée du trou. Vaseline sur l'articulation, époxy seulement sur les tiges. L'axe de charnière doit rester au centre du nez arrondi. Débattement libre de 25° avant de coller."
+    },
+    {
+      "titre": "Enfiler tubes et stabilisateurs",
+      "texte": "Tubes de 8 et 4 mm centrés et collés dans le fuselage, tube de 6 mm libre dans sa lumière. Chaque ensemble glisse vers le centre d'un seul mouvement. Coller les deux volets sur le tube de 6 mm, bien alignés entre eux."
+    },
+    {
+      "titre": "Poser la gouverne de direction",
+      "texte": "4 charnières, dont une dans l'étambot, tiges coupées de même. Présenter à sec, puis coller les tiges."
+    },
+    {
+      "titre": "Visser les servos de queue",
+      "texte": "Percer à 1,5 mm à travers les oreilles. Mettre les servos au neutre avant de monter les palonniers. Passage prévu : 31 × 11 mm. Visser les palonniers."
+    },
+    {
+      "titre": "Monter les tringles de queue",
+      "texte": "Coller les embouts M2 dans ou sur le jonc à l'époxy, puis ligaturer au fil et noyer de cyano. Tirer dessus à 5 kg : rien ne doit glisser. Chapes métal, contre-écrou et bague de sécurité. Gouvernes au neutre, servos au neutre."
+    },
+    {
+      "titre": "Monter la roulette de queue",
+      "texte": "Étirer le pneu TPU sur sa jante. Vis M3 × 25 comme axe, rondelle de chaque côté, écrou freiné : la roue tourne librement. Puis 2 vis M3 × 10 sous le fuselage, dans les avant-trous."
+    },
+    {
+      "titre": "Coller l'aile gauche sur son tube",
+      "texte": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Puis époxy entre panneaux, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller. Finir par le saumon et son pion de 4 mm. Passer la rallonge de servo."
+    },
+    {
+      "titre": "Assembler l'aileron gauche",
+      "texte": "Les 3 tronçons sur le jonc de 4 mm, à plat, sans vrillage. Guignol collé dans sa fente. 6 charnières, 2 par tronçon. Couper les tiges : 17 mm depuis l'axe côté gouverne, et côté fixe à la profondeur mesurée du trou."
+    },
+    {
+      "titre": "Coller l'aile droite sur son tube",
+      "texte": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Puis époxy entre panneaux, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller. Finir par le saumon et son pion de 4 mm. Passer la rallonge de servo."
+    },
+    {
+      "titre": "Assembler l'aileron droit",
+      "texte": "Les 3 tronçons sur le jonc de 4 mm, à plat, sans vrillage. Guignol collé dans sa fente. 6 charnières, 2 par tronçon. Couper les tiges : 17 mm depuis l'axe côté gouverne, et côté fixe à la profondeur mesurée du trou."
+    },
+    {
+      "titre": "Coller les stickers des ailes et de la queue",
+      "texte": "Même méthode. Rideau rouge dessus, violet étoilé dessous : c'est le repère pour voir si l'avion vole sur le dos. L'immatriculation F-IXME est une blague : elle ne remplace pas le marquage obligatoire. Laisser libres charnières, trappes et vis. Ne pas chauffer le film : le PLA ramollit vers 55 °C."
+    },
+    {
+      "titre": "Monter les servos d'aileron",
+      "texte": "Percer les plots à 1,5 mm à travers les oreilles du servo, puis visser. Palonnier au neutre, puis trappe avec 4 vis M2. Tringle M2 avec chape à chaque bout."
+    },
+    {
+      "titre": "Percer le train",
+      "texte": "Le train arrive non percé, et ses cotes sont données « environ ». Le mesurer d'abord. Masque FFP2 : la poussière de verre est nocive. Centrer l'appui plat sur le dessous de l'avion, perpendiculaire au fuselage, et pointer les 4 trous à travers la cale. Percer à 3 mm, puis les 2 trous d'axe à 4,2 mm, à 11 mm du bout et bien face à face. Foret neuf, bois dessous, bords ébavurés. Appui de plus de 9 mm d'épaisseur : prendre des vis plus longues."
+    },
+    {
+      "titre": "Fixer le train et les roues",
+      "texte": "Train sous la cale, jambes vers l'avant du tube d'aile : 4 vis nylon M2,5 × 30 serrées à la main, sans frein filet ni métal. C'est le fusible : elles doivent casser avant le fuselage. En garder 8 dans la caisse. Pneus TPU étirés sur les jantes, sans colle. Axe M4 × 45 à travers carénage, roue et jambe, un écrou freiné. Une goutte d'époxy entre carénage et jambe empêche la rotation."
+    },
+    {
+      "titre": "Installer le variateur sous la platine",
+      "texte": "Variateur de 80 A. Souder le condensateur sur l'entrée du variateur, en respectant le + et le –. Variateur sous la platine batterie avec 2 colliers. La platine descend par la trappe, puis avance sous le nez. 6 vis M3 × 8. Relier les 3 fils moteur."
+    },
+    {
+      "titre": "Installer platine, carte et récepteur",
+      "texte": "Régler le BEC sur 6,0 V et le mesurer au voltmètre avant tout branchement. Le fixer sous la platine avec un collier. La platine descend par la trappe puis recule, 4 vis M3 × 8. Carte sur vis nylon, flèche vers le nez. Récepteur sur mousse, antennes à 90°, loin du carbone."
+    },
+    {
+      "titre": "Câbler la puissance",
+      "texte": "Rouge : batterie, prise d'armement, puis + du variateur. Noir : batterie, puis – du variateur, sans coupure. Le BEC se branche côté batterie, avant la prise : fiche retirée, les servos marchent et le moteur non. Contrôler chaque polarité au voltmètre, batterie absente puis présente."
+    },
+    {
+      "titre": "Câbler la commande",
+      "texte": "BEC vers le rail servos de la carte, seul à l'alimenter. Prise du variateur : retirer et isoler son fil rouge, pour ne pas mettre deux BEC en parallèle. Carte et récepteur s'alimentent selon leurs notices, jamais en 6 V sur une entrée 5 V. Tout attacher, loin du bord des trappes."
+    },
+    {
+      "titre": "Tester les gouvernes, hélice démontée",
+      "texte": "Fiche d'armement retirée, puis batterie branchée : seuls les servos vivent. Sens des gouvernes, puis sens des corrections de la carte. Débattements de premier vol : ailerons 15°, profondeur 12°, direction 25°, expo 30 %. Bouger tous les servos ensemble : le rail doit rester au-dessus de 5,5 V."
+    },
+    {
+      "titre": "Tester le moteur, hélice démontée",
+      "texte": "Avion attaché, fiche enfichée. Vérifier le sens de rotation, puis éteindre la radio : le moteur doit s'arrêter. Retirer la fiche, débrancher la batterie."
+    },
+    {
+      "titre": "Poser le capot moteur",
+      "texte": "4 vis M3 autotaraudeuses, hélice retirée. Le moteur doit tourner à la main sans rien toucher."
+    },
+    {
+      "titre": "Monter les ailes",
+      "texte": "Tube de 20 mm au centre, ailes en butée. Par aile, depuis l'intérieur du fuselage : une vis M4 × 30 devant, à travers le couple de train, et une M4 × 20 derrière. Brancher les ailerons."
+    },
+    {
+      "titre": "Sangler la batterie et centrer",
+      "texte": "Fiche retirée. Deux sangles, batterie reculée vers 84 mm devant le tube d'aile, presque contre lui. Point d'équilibre visé : 4 mm derrière l'axe du tube de 20 mm, jamais plus de 10 mm derrière. Le calcul le donne là avec la batterie au plus loin. L'avancer rend l'avion plus calme. Le mesurer sur l'avion fini et décaler la batterie."
+    },
+    {
+      "titre": "Fermer la verrière sans outil",
+      "texte": "Fiche d'armement retirée, dans la poche. Brancher la batterie, caler son fil. Engager les 2 crochets à l'avant, arrière levé, puis abaisser. Appuyer et pousser une goupille par côté dans chaque œil, jusqu'au clic. Deux rubans rouges visibles = verrouillé. Tirer vers le haut : rien ne bouge."
+    },
+    {
+      "titre": "S'entraîner à ouvrir en urgence",
+      "texte": "Dans l'ordre : gaz à zéro, fiche d'armement, 2 goupilles, soulever l'arrière, batterie. Rester derrière l'aile, jamais devant l'hélice. Le refaire dix fois au calme. Si la batterie gonfle ou fume, ne pas l'attraper : s'écarter et appeler les secours."
+    },
+    {
+      "titre": "Monter l'hélice, fiche retirée",
+      "texte": "Vérifier que la fiche est dehors. Hélice du commerce équilibrée, jamais imprimée, écrou serré à la clé, métal contre hélice. Devant l'écrou : porte-cône, puis son propre écrou freiné, puis le cône avec 4 vis M3 × 16. Faire tourner à la main : s'il y a du faux-rond, corriger au ruban à l'intérieur. Filetage trop court ou cône qui vibre : voler sans cône. À partir d'ici, ne plus passer devant ni à côté du disque de l'hélice."
+    },
+    {
+      "titre": "Armer en dernier, depuis l'arrière",
+      "texte": "Radio allumée, gaz à zéro, avion retenu par un aide, personne devant ni sur les côtés. Se placer derrière l'aile et enficher d'un geste franc. Ruban rouge visible quand la fiche est en place. Au retour : gaz à zéro, retirer la fiche avant tout autre geste."
+    },
+    {
+      "titre": "Contrôler après le premier essai moteur",
+      "texte": "Fiche retirée. Resserrer les 4 vis M4 et contrôler les M3, puis avant chaque séance. Support moteur trop chaud pour y laisser le doigt : ouvrir davantage le capot. Tirer sur chaque chape, chaque gouverne et la verrière. Regarder les 4 vis nylon et le train après chaque atterrissage dur : lame blanchie ou fendue, la remplacer. Goupille molle ou œil qui tourne : ne pas voler."
+    },
+    {
+      "titre": "Charger et stocker la LiPo",
+      "texte": "Hors de l'avion, en mode équilibrage 6S, 4,2 V par élément et 4 A au plus. Sac de charge sur sol minéral, loin de tout combustible, sans jamais s'éloigner. Se poser vers 3,7 V par élément au repos. Stocker à 3,8 V. Batterie gonflée, percée ou après un choc : l'isoler dehors, ne plus la charger."
+    }
+  ],
+  "outils": [
+    "Imprimante Bambu Lab H2C, buse 0,4 mm",
+    "Scie fine ou disque diamant",
+    "Masque FFP2",
+    "Clés hexagonales 2, 2,5 et 3 mm, dont une de 200 mm",
+    "Fer à souder 60 W et panne pour inserts",
+    "Équerre et règle de 1 m",
+    "Balance de cuisine",
+    "Foret 1,5 mm",
+    "Raclette feutre",
+    "Voltmètre",
+    "Tournevis dynamométrique 0,5 N·m ou petite clé courte",
+    "Fer 80 W au moins pour les XT90",
+    "Lunettes de protection",
+    "Sangle large et 28 kg de charge, pour l'essai du tube"
+  ],
+  "achats": [
+    {
+      "nom": "Moteur, référence HobbyKing",
+      "note": "PROPDRIVE V2 4258 500KV Reversed Shaft, 40,34 € HT, 1 seul en stock le 22/12/2026. https://hobbyking.com/propdrive-v2-4258-500kv-reversed-shaft-brushless-outrunner-motor.html"
+    },
+    {
+      "nom": "Variateur, référence HobbyKing",
+      "note": "Turnigy Plush-32 80A 2-6S, 32,92 € relevés le 22/12/2026, peu de stock : vérifier qu'il part pour la France. 80 A pour un moteur de 60 A au plus. https://hobbyking.com/fr_fr/turnigy-plush-32-80a-2-6s-brushless-speed-controller-w-bec-rev1-1-0.html"
+    },
+    {
+      "nom": "Servos, référence HobbyKing",
+      "note": "Les 4 servos : Turnigy TGY-811, 21,76 € pièce, 4 en stock. https://hobbyking.com/turnigy-tgy-811-slim-wing-ds-mg-servo.html"
+    },
+    {
+      "nom": "Batterie, référence HobbyKing",
+      "note": "Turnigy Heavy Duty 4000mAh 6S 60C XT90, 49,75 €. https://hobbyking.com/turnigy-heavy-duty-4000mah-6s-60c-lipo-battery-pack-w-xt90.html"
+    },
+    {
+      "nom": "Récepteur, référence HobbyKing",
+      "note": "HelloRadioSky HR8E ELRS, 24,20 à 29,04 €. Demande une radio ELRS. https://hobbyking.com/helloradiosky-hr8e-elrs-9-channel-2-4ghz-receiver-black.html"
+    },
+    {
+      "nom": "BEC séparé, référence HobbyKing",
+      "note": "ZTW UBEC 8A G2, 29,99 $, en stock Global le 22/12/2026. Entrée 7 à 34 V selon Motion RC. https://hobbyking.com/fr_fr/ztw-ubec-8a-g2-peak-15a-adjustable-output-voltage-5v-6v-7-4v-8-4v-external-bec.html"
+    },
+    {
+      "nom": "Connecteurs XT90",
+      "note": "Flash RC : 1 XT90-S femelle, 1,54 €, et 2 XT90 mâles, 1,25 € pièce, plus la prise côté variateur selon celle livrée. https://www.flashrc.com/fr/2675-prise-xt30-xt60-xt90"
+    },
+    {
+      "nom": "Fil silicone 10 AWG",
+      "note": "1 m rouge, 0,5 m noir"
+    },
+    {
+      "nom": "Fil silicone 18 AWG",
+      "note": "0,5 m rouge et noir, pour le BEC et la carte"
+    },
+    {
+      "nom": "Condensateur 1000 µF, 50 V, faible ESR",
+      "note": "Au variateur, car la fiche allonge les fils de batterie",
+      "quantite": 1
+    },
+    {
+      "nom": "Gaine thermorétractable et ruban rouge"
+    },
+    {
+      "nom": "Sac ou coffret de charge LiPo"
+    },
+    {
+      "nom": "Carte de vol, hors HobbyKing",
+      "note": "Aucune en stock chez HobbyKing. Matek F405-Wing ou équivalent, 56 × 36 mm, entraxe 30,5 mm"
+    },
+    {
+      "nom": "Hélice du moteur retenu",
+      "note": "APC Thin Electric 14x7, 7,74 € chez Flash RC : https://www.flashrc.com/fr/apc-thin-electric/1442-helice-apc-thin-electric-14x7-686661140059.html. Garder ce diamètre : une 16 pouces surchargerait ce moteur"
+    },
+    {
+      "nom": "Filament Bambu Lab PLA Aero blanc",
+      "note": "2 bobines : https://eu.store.bambulab.com/fr/products/pla-aero. Environ 1,3 kg dans l'avion une fois expansé. Parts affiche plus, car il compte du PLA non expansé",
+      "quantite": 2
+    },
+    {
+      "nom": "Filament PETG",
+      "note": "Environ 600 g, pour les pièces grises, le couple de train, les jantes et le cône"
+    },
+    {
+      "nom": "Filament TPU 95A",
+      "note": "Environ 30 g : 2 pneus de 65 mm et celui de la roulette"
+    },
+    {
+      "nom": "Train principal Topmodel Fibre EXTRA 1600",
+      "note": "Réf. 134FE16, 10,80 €, 5 en stock le 23/12/2026 : https://www.topmodel.fr/fibre-de-verre-C624?lang=fr. Environ 330 × 155 mm, appui 90 × 25 mm, livré non percé. Sinon Engel, mêmes cotes, 12 € : https://www.engelmt.de/mtaccessories/landing-gear-wheels-und-accessories/landing-gear/fibreglass/grp-landing-gear-330x155-extra-1600. Masse d'avion maximale non indiquée",
+      "quantite": 1
+    },
+    {
+      "nom": "Tubes carbone, où les acheter",
+      "note": "carbonetube.net. Clé d'aile 20 × 17, version drapée réf. 0242CTPP2017-1, 30 € : demander si elle tient 400 MPa. https://carbonetube.net/produit.php?cat=TCUE. Deux 10 × 8 à 9 € et un 8 × 6 à 8 €, en 1 m : https://carbonetube.net/produit.php?cat=TCUB. Voir aussi le 6 × 4 et les joncs de 4 mm"
+    },
+    {
+      "nom": "Jonc carbone 4 mm, 1 m",
+      "note": "12 pions de 22 mm et 2 pions de 26 mm pour les saumons",
+      "quantite": 1
+    },
+    {
+      "nom": "Charnières à axe MP JET 4,5 × 70 mm",
+      "note": "4 lots de 6 chez Flash RC, il en faut 22 : https://www.flashrc.com/fr/318-charnieres. 6 par aileron, 3 par volet de profondeur, 4 à la direction. Tiges à raccourcir, voir les étapes. En essayer une dans une chute avant de percer dans le vrai : trou de 4,6 mm, logement de 7 mm de large",
+      "quantite": 22
+    },
+    {
+      "nom": "Époxy 30 min",
+      "note": "Environ 100 g"
+    },
+    {
+      "nom": "Colle cyano épaisse"
+    },
+    {
+      "nom": "Vis M4 × 30 et écrous M4",
+      "note": "Vis d'aile avant, à travers le couple de train, sans rondelle",
+      "quantite": 2
+    },
+    {
+      "nom": "Vis M4 × 20 et écrous M4",
+      "note": "Vis d'aile arrière",
+      "quantite": 2
+    },
+    {
+      "nom": "Vis M4 × 30, rondelles et écrous freinés M4",
+      "note": "Support moteur",
+      "quantite": 4
+    },
+    {
+      "nom": "Vis M4 × 45, rondelles et écrou freiné",
+      "note": "Axes de roue",
+      "quantite": 2
+    },
+    {
+      "nom": "Vis nylon M2,5 × 30 et écrous nylon",
+      "note": "Fusible du train : 4 montées, 8 de rechange. Jamais en acier",
+      "quantite": 12
+    },
+    {
+      "nom": "Vis M3 × 25, écrou freiné et rondelles",
+      "note": "Axe de la roulette de queue",
+      "quantite": 1
+    },
+    {
+      "nom": "Vis M3 × 16 et écrous freinés M3",
+      "note": "Cône sur son porte-cône",
+      "quantite": 4
+    },
+    {
+      "nom": "Écrou freiné au filetage du porte-hélice",
+      "note": "Bloque le porte-cône devant l'écrou d'hélice. Filetage à mesurer sur le moteur reçu",
+      "quantite": 1
+    },
+    {
+      "nom": "Vis autotaraudeuses M3 × 10",
+      "note": "Roulette de queue",
+      "quantite": 2
+    },
+    {
+      "nom": "Vis M3 × 10",
+      "note": "4 pour le moteur. Vérifier la longueur utile sur sa notice. Avec rondelles larges M3 et frein filet moyen",
+      "quantite": 4
+    },
+    {
+      "nom": "Vis autotaraudeuses M3 × 8",
+      "note": "12 pour les platines, 4 pour le capot",
+      "quantite": 16
+    },
+    {
+      "nom": "Goupilles bêta de rechange",
+      "note": "En prendre 4 : 2 en vol, 2 dans la caisse. Fil de 3 mm, pour axe de 10 à 14 mm. Chez vis-express en acier zingué, 0,60 € pièce, à huiler contre la rouille : https://www.vis-express.fr/524-goupille-beta",
+      "quantite": 2
+    },
+    {
+      "nom": "Rondelles, écrou et écrou freiné M5",
+      "note": "Pour les 2 vis à œil. Mesurer l'œil reçu : 12 mm de diamètre, 6 mm d'épaisseur, trou de 5 mm. Sinon corriger la fente du boîtier avant d'imprimer",
+      "quantite": 2
+    },
+    {
+      "nom": "Vis M3 × 20, écrou freiné et rondelle large",
+      "note": "Gâches avant de la verrière",
+      "quantite": 2
+    },
+    {
+      "nom": "Mousse adhésive 1,5 × 5 mm",
+      "note": "0,6 m, joint de verrière"
+    },
+    {
+      "nom": "Ruban rouge 12 mm",
+      "note": "Un sur chaque goupille"
+    },
+    {
+      "nom": "Vis autotaraudeuses M2 × 8",
+      "note": "Trappes de servo",
+      "quantite": 8
+    },
+    {
+      "nom": "Vis nylon M2,5 × 12 et écrous",
+      "note": "Carte de vol",
+      "quantite": 4
+    },
+    {
+      "nom": "Tringles d'aileron M2 avec 2 chapes",
+      "note": "Environ 110 mm. Ne pas utiliser ces tiges pour la queue",
+      "quantite": 2
+    },
+    {
+      "nom": "Embouts filetés M2 pour jonc de 4 mm, avec chapes métal",
+      "note": "2 par tringle de queue. Embouts chez Flash RC, lot de 5 : https://www.flashrc.com/fr/embouts-de-chape/1005833-embout-de-commande-alu-m2-pour-tube-carbone-dia-4-mm-s5.html",
+      "quantite": 4
+    },
+    {
+      "nom": "Rallonges de servo",
+      "note": "2 de 40 cm pour les ailes, 2 de 60 cm pour la queue",
+      "quantite": 4
+    },
+    {
+      "nom": "Sangles velcro 20 mm",
+      "note": "Batterie",
+      "quantite": 2
+    },
+    {
+      "nom": "Colliers, frein filet, adhésif mousse",
+      "note": "Frein filet moyen, sur métal seulement : il attaque le plastique"
+    },
+    {
+      "nom": "Vinyle adhésif fin pour imprimante UV",
+      "note": "5 planches de 290 × 400 mm, blanc, 150 g/m² au plus. Pas besoin de film transfert"
+    }
+  ]
+}
