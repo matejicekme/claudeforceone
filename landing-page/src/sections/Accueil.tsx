@@ -29,9 +29,9 @@ export function Accueil() {
                 <a className="bouton plein" href="#notice">
                   Ouvrir la notice
                 </a>
-                <LienExterne className="bouton blanc" href={projet.modele3d}>
+                <a className="bouton blanc" href={projet.modele3d}>
                   Voir le modèle 3D
-                </LienExterne>
+                </a>
                 <LienExterne className="bouton blanc" href={github.depot}>
                   Voir sur GitHub
                 </LienExterne>

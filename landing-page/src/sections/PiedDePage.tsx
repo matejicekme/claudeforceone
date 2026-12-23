@@ -21,7 +21,7 @@ export function PiedDePage() {
               {titre}
             </a>
           ))}
-          <LienExterne href={projet.modele3d}>Modèle 3D</LienExterne>
+          <a href={projet.modele3d}>Modèle 3D</a>
           <LienExterne href={github.modeles3mf}>Fichiers 3MF</LienExterne>
           <LienExterne href={github.depot}>GitHub</LienExterne>
         </nav>

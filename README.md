@@ -13,7 +13,7 @@ Un avion RC de voltige de 1600 mm d'envergure, à imprimer en 3D.
 | Dossier | Contenu |
 |---|---|
 | [`3MF/`](3MF) | Fichiers à imprimer, classés par matière (PLA Aero, PETG, TPU), et préréglages Bambu Studio |
-| [`instructions/`](instructions) | Manuel de montage en HTML, à télécharger puis à ouvrir dans un navigateur |
+| [`instructions/`](instructions) | Manuel de montage en HTML, à [ouvrir en ligne](https://www.claudeforceone.com/manuel-de-montage.html) ou à télécharger pour le lire hors ligne |
 | [`landing-page/`](landing-page) | Code du site (React, TypeScript, Vite, three.js) |
 
 Avant d'imprimer, lire la [notice d'impression (PDF)](3MF/LIRE_EN_PREMIER_Notice_impression.pdf).

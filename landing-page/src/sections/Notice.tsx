@@ -9,7 +9,7 @@ import { Progression } from '../components/Progression.tsx'
 import { ToutDecocher } from '../components/ToutDecocher.tsx'
 import { chapitres, etapes, preparation, type Fiche } from '../data/fiches.ts'
 import { notice } from '../data/notice.ts'
-import { github, projet } from '../data/projet.ts'
+import { projet } from '../data/projet.ts'
 import { useCoches } from '../hooks/useCoches.ts'
 import { ecrire, lire } from '../lib/stockage.ts'
 import { slug } from '../lib/texte.ts'
@@ -83,9 +83,9 @@ export function Notice() {
           <div>
             <h2>La notice d’assemblage</h2>
             <p className="chapeau">
-              {preparation.length} préparations, puis {etapes.length} étapes animées en 3D. Le modèle complet se manipule{' '}
-              <LienExterne href={projet.modele3d}>par ici</LienExterne>. Pour l’atelier, le{' '}
-              <LienExterne href={github.manuel}>manuel de montage en HTML</LienExterne> se télécharge sur GitHub.
+              {preparation.length} préparations, puis {etapes.length} étapes animées en 3D. L’avion entier se manipule sur{' '}
+              <a href={projet.modele3d}>la page du modèle 3D</a>, assemblé ou éclaté. Pour l’atelier, le{' '}
+              <LienExterne href={projet.manuel}>manuel de montage en HTML</LienExterne> s’ouvre à part et s’enregistre pour être lu hors ligne.
             </p>
             <div className="garde">
               <h3>Avant de commencer</h3>

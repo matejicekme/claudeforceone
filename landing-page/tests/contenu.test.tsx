@@ -2,10 +2,12 @@ import { existsSync, readFileSync } from 'node:fs'
 import { renderToString } from 'react-dom/server'
 import { beforeAll, describe, expect, it } from 'vitest'
 import { App } from '../src/App.tsx'
-import { deroule, gestes, piecesEtape, pieces } from '../src/atelier/deroule.ts'
+import { deroule, estSticker, gestes, piecesEtape, pieces } from '../src/atelier/deroule.ts'
 import { vues } from '../src/atelier/vues.ts'
 import { phases, titresSecurite } from '../src/data/notice.ts'
-import { fichiers, github } from '../src/data/projet.ts'
+import { fichiers, PAGE_MODELE } from '../src/data/fichiers.ts'
+import { github, projet } from '../src/data/projet.ts'
+import { ecartDe } from '../src/maquette/eclate.ts'
 import { decouperLiens, phrases } from '../src/lib/texte.ts'
 
 interface Source {
@@ -79,6 +81,27 @@ describe('animations', () => {
   })
 })
 
+describe('vue éclatée', () => {
+  const boites = pieces
+    .filter(({ id }) => !estSticker(id))
+    .map(({ id, origine, taille }) => {
+      const ecart = ecartDe(id)
+      if (!ecart) throw new Error(`Pièce sans place dans l’éclaté : ${id}`)
+      const min = origine.map((valeur, axe) => valeur + ecart[axe])
+      return { id, min, max: min.map((valeur, axe) => valeur + taille[axe]) }
+    })
+
+  it('place chaque pièce, sans que deux pièces se chevauchent', () => {
+    const chevauchements = boites.flatMap((a, rang) =>
+      boites
+        .slice(rang + 1)
+        .filter((b) => [0, 1, 2].every((axe) => Math.min(a.max[axe], b.max[axe]) > Math.max(a.min[axe], b.min[axe])))
+        .map((b) => `${a.id} et ${b.id}`),
+    )
+    expect(chevauchements).toEqual([])
+  })
+})
+
 describe('achats', () => {
   it('affiche chaque article une fois, avec sa note et ses liens', () => {
     const lignes = [...page.querySelectorAll('.groupe:not(.complements) li')]
@@ -117,10 +140,11 @@ describe('page', () => {
     }
   })
 
-  it('renvoie vers GitHub, et vers des fichiers qui existent dans le dépôt', () => {
+  it('renvoie vers GitHub, le manuel et le modèle 3D, et vers des fichiers qui existent dans le dépôt', () => {
     const liens = [...page.querySelectorAll('a')].map((lien) => lien.getAttribute('href'))
-    for (const url of Object.values(github)) expect(liens).toContain(url)
+    for (const url of [...Object.values(github), projet.manuel, projet.modele3d]) expect(liens).toContain(url)
     for (const chemin of Object.values(fichiers)) expect(existsSync(`../${chemin}`), chemin).toBe(true)
+    expect(existsSync(PAGE_MODELE)).toBe(true)
   })
 
   it('dit que l’avion n’a pas volé et n’est pas affilié', () => {
