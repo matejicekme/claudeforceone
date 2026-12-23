@@ -132,6 +132,24 @@ describe('page', () => {
   })
 })
 
+describe('partage social', () => {
+  const tete = new DOMParser().parseFromString(readFileSync('index.html', 'utf8'), 'text/html')
+  const balise = (nom: string) => tete.querySelector(`meta[property="${nom}"]`)?.getAttribute('content') ?? ''
+
+  it('pointe vers une image qui existe, aux dimensions annoncées', () => {
+    const adresse = new URL(balise('og:image'))
+    expect(adresse.origin).toBe(new URL(balise('og:url')).origin)
+    const image = readFileSync(`public${adresse.pathname}`)
+    // Un PNG porte sa largeur et sa hauteur aux octets 16 et 20.
+    expect(String(image.readUInt32BE(16))).toBe(balise('og:image:width'))
+    expect(String(image.readUInt32BE(20))).toBe(balise('og:image:height'))
+  })
+
+  it('annonce le bon nombre d’étapes', () => {
+    expect(balise('og:description')).toContain(`${source.steps.length} étapes`)
+  })
+})
+
 describe('texte', () => {
   it('découpe les phrases sans perdre de caractère', () => {
     for (const { note } of source.steps) expect(phrases(note).join('')).toBe(note)

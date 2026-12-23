@@ -2,7 +2,7 @@
 
 Un avion RC de voltige de 1600 mm d'envergure, à imprimer en 3D.
 
-**[Voir le site](https://matejicekme.github.io/claudeforceone/)** : démarche, chiffres, liste des pièces et notice d'assemblage animée.
+**[Voir le site](https://www.claudeforceone.com/)** : démarche, chiffres, liste des pièces et notice d'assemblage animée.
 
 ![Vue 3D de l'avion](landing-page/src/assets/avion/iso.webp)
 
