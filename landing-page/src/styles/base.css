@@ -298,11 +298,14 @@ a {
 .navigation :focus-visible {
   outline-offset: -4px;
 }
+.navigation-langue {
+  margin-left: auto;
+}
 .navigation-bouton {
   display: none;
 }
-/* Sous cette largeur, les six liens ne tiennent plus sur une ligne. */
-@media (max-width: 700px) {
+/* Sous cette largeur, les liens ne tiennent plus sur une ligne, dans les deux langues. */
+@media (max-width: 860px) {
   .navigation-bouton {
     display: flex;
     align-items: center;
@@ -339,6 +342,9 @@ a {
     padding: 12px max(5vw, 16px);
     border-top: 1px solid rgb(255 255 255 / 0.2);
     font-size: 18px;
+  }
+  .navigation-langue {
+    margin-left: 0;
   }
 }
 

@@ -20,6 +20,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { estSticker, pieces } from '../atelier/deroule.ts'
 import { lireAretes, lireSurface } from '../atelier/geometrie.ts'
 import type { Triplet } from '../atelier/types.ts'
+import { t } from '../langue/langue.ts'
 import { ecartDe } from './eclate.ts'
 
 const { degToRad, smootherstep, smoothstep } = MathUtils
@@ -147,7 +148,7 @@ export class Maquette {
       const coins = Array.from({ length: 8 }, (_, coin) =>
         vecteur(piece.origine.map((valeur, axe) => valeur + ((coin >> axe) & 1 ? piece.taille[axe] : 0))),
       )
-      this.montees.push({ nom: piece.nom, noeud, surface, aretes, ecart: vecteur(ecart), coins })
+      this.montees.push({ nom: t(piece.nom), noeud, surface, aretes, ecart: vecteur(ecart), coins })
     }
   }
 

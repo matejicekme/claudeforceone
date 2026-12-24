@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import urlPieces from '../assets/modele/pieces.bin?url'
 import type { EtatLecteur, LecteurMontage } from '../atelier/lecteur.ts'
+import { t } from '../langue/langue.ts'
 
 const VITESSES = [
   { valeur: 0.5, libelle: 'Lent' },
@@ -86,24 +87,24 @@ export function AnimationEtape({ numero, titre }: { numero: number; titre: strin
   if (indisponible) {
     return (
       <p className="animation-absente">
-        L’animation 3D ne peut pas s’afficher sur cet appareil. Les consignes écrites restent complètes.
+        {t('L’animation 3D ne peut pas s’afficher sur cet appareil. Les consignes écrites restent complètes.')}
       </p>
     )
   }
 
   return (
     <div ref={cadre} className="animation">
-      <canvas ref={toile} role="img" aria-label={`Animation 3D : ${titre}`} />
-      {!lecteur && <p className="animation-attente">Chargement du modèle 3D…</p>}
+      <canvas ref={toile} role="img" aria-label={t('Animation 3D : {titre}', { titre })} />
+      {!lecteur && <p className="animation-attente">{t('Chargement du modèle 3D…')}</p>}
       <p className="animation-geste">
         {geste}
-        {fils && <small>Trajet des fils schématique</small>}
+        {fils && <small>{t('Trajet des fils schématique')}</small>}
       </p>
       <div className="animation-commandes" inert={!lecteur}>
         {animee && (
           <>
             <button type="button" onClick={() => lecteur?.lire()}>
-              {lecture ? 'Pause' : finie ? 'Rejouer' : 'Lire'}
+              {t(lecture ? 'Pause' : finie ? 'Rejouer' : 'Lire')}
             </button>
             <input
               ref={curseur}
@@ -112,12 +113,12 @@ export function AnimationEtape({ numero, titre }: { numero: number; titre: strin
               min="0"
               max="1000"
               defaultValue="0"
-              aria-label="Avancement de l’animation"
+              aria-label={t('Avancement de l’animation')}
               onChange={(e) => lecteur?.aller(Number(e.target.value) / 1000)}
             />
             <select
               id="animation-vitesse"
-              aria-label="Vitesse"
+              aria-label={t('Vitesse')}
               value={vitesse}
               onChange={(e) => {
                 const valeur = Number(e.target.value)
@@ -127,7 +128,7 @@ export function AnimationEtape({ numero, titre }: { numero: number; titre: strin
             >
               {VITESSES.map(({ valeur, libelle }) => (
                 <option key={valeur} value={valeur}>
-                  {libelle}
+                  {t(libelle)}
                 </option>
               ))}
             </select>
@@ -142,10 +143,10 @@ export function AnimationEtape({ numero, titre }: { numero: number; titre: strin
             lecteur?.rendreTransparent(!transparence)
           }}
         >
-          Voir à travers
+          {t('Voir à travers')}
         </button>
         <button type="button" className="secondaire" onClick={() => lecteur?.recadrer()}>
-          Recadrer
+          {t('Recadrer')}
         </button>
       </div>
     </div>

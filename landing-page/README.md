@@ -32,6 +32,15 @@ npm run modele           # regénère src/assets/modele/avion.bin depuis source/
 Le défilement démonte l'avion : la scène reste collée pendant la hauteur de `.course` (`src/styles/sections.css`).
 L'accueil passe à l'image fixe sans WebGL, ou si le visiteur demande moins d'animations. Le film ne se joue pas quand on arrive par un lien vers une section.
 
+## Version anglaise
+
+Le français est la langue d'origine. Dans le code, chaque texte affiché passe par `t('texte français')`, et `src/langue/en.json` donne sa traduction.
+Un texte modifié en français doit l'être aussi comme clé dans `en.json` : `npm test` cite ceux qui manquent.
+Le manuel anglais est tiré du manuel français à la publication, avec le même dictionnaire et `src/langue/manuel-en.json` pour l'habillage de la page.
+La version en un seul fichier (`build:autonome`) n'existe qu'en français.
+
+## À savoir
+
 Un nouvel achat dans la source doit être rangé dans une boutique (`src/data/achats.ts`) : le test échoue sinon.
 Les cases cochées vivent dans le `localStorage`, sous des clés `claude-force-one.*.v1`, avec un identifiant tiré du titre.
 

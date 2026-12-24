@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { Navigation } from './components/Navigation.tsx'
+import { t } from './langue/langue.ts'
 import { Accueil } from './sections/Accueil.tsx'
 import { Chiffres } from './sections/Chiffres.tsx'
 import { Decoration } from './sections/Decoration.tsx'
@@ -21,7 +22,7 @@ export function App() {
   return (
     <>
       <a className="evitement" href="#contenu">
-        Aller au contenu
+        {t('Aller au contenu')}
       </a>
       <Navigation />
       <main id="contenu">

@@ -1,4 +1,5 @@
-import { fichiers, PAGE_MANUEL, PAGE_MODELE } from './fichiers.ts'
+import { langue } from '../langue/langue.ts'
+import { fichiers, pages } from './fichiers.ts'
 
 const depot = 'https://github.com/matejicekme/claudeforceone'
 
@@ -11,13 +12,24 @@ export const github = {
   noticeImpression: surGithub('blob', fichiers.noticeImpression),
 } as const
 
-/** La version en un seul fichier voyage seule : ses liens doivent mener au site publié. */
-const site = import.meta.env.MODE === 'autonome' ? 'https://www.claudeforceone.com/' : './'
+/** Racine du site. La version en un seul fichier voyage seule : ses liens doivent mener au site publié. */
+const site =
+  import.meta.env.MODE === 'autonome' ? 'https://www.claudeforceone.com/' : langue === 'en' ? '../' : './'
 
 export const projet = {
-  manuel: `${site}${PAGE_MANUEL}`,
-  modele3d: `${site}${PAGE_MODELE}`,
+  manuel: `${site}${pages[langue].manuel}`,
+  modele3d: `${site}${pages[langue].modele}`,
   etat: 'Ni imprimé, ni testé en vol au 23 décembre 2026.',
+} as const
+
+const autre = langue === 'en' ? 'fr' : 'en'
+
+/** Les mêmes pages dans l'autre langue. */
+export const autreLangue = {
+  code: autre,
+  nom: autre === 'en' ? 'English' : 'Français',
+  accueil: `${site}${pages[autre].accueil}`,
+  modele3d: `${site}${pages[autre].modele}`,
 } as const
 
 export const sections = [

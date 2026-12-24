@@ -11,6 +11,7 @@ import { notice } from '../data/notice.ts'
 import { github } from '../data/projet.ts'
 import type { Achat } from '../data/types.ts'
 import { useCoches } from '../hooks/useCoches.ts'
+import { t } from '../langue/langue.ts'
 import { slug } from '../lib/texte.ts'
 
 interface Ligne extends Achat {
@@ -29,13 +30,20 @@ interface Groupe {
 const parNom = new Map(notice.achats.map((achat) => [achat.nom, achat]))
 
 function versLigne(achat: Achat): Ligne {
-  const affichage = quantites[achat.nom] ?? achat.quantite?.toString()
-  return { ...achat, id: `achat-${slug(achat.nom)}`, affichage }
+  const quantite = quantites[achat.nom]
+  return {
+    nom: t(achat.nom),
+    note: achat.note && t(achat.note),
+    id: `achat-${slug(achat.nom)}`,
+    affichage: quantite ? t(quantite) : achat.quantite?.toString(),
+  }
 }
 
 const groupes: Groupe[] = [
   ...boutiques.map(({ articles, ...boutique }) => ({
     ...boutique,
+    nom: t(boutique.nom),
+    note: boutique.note && t(boutique.note),
     lignes: articles.map((nom) => {
       const achat = parNom.get(nom)
       if (!achat) throw new Error(`Article absent de la notice : ${nom}`)
@@ -44,12 +52,15 @@ const groupes: Groupe[] = [
   })),
   {
     id: 'complements',
-    nom: 'Absents de la liste d’origine',
-    note: 'Présents dans le modèle 3D ou cités par la notice, sans référence ni prix relevé. À choisir avant de commander le reste.',
+    nom: t('Absents de la liste d’origine'),
+    note: t(
+      'Présents dans le modèle 3D ou cités par la notice, sans référence ni prix relevé. À choisir avant de commander le reste.',
+    ),
     lignes: complements.map(({ quantiteTexte, ...piece }) => ({
-      ...piece,
+      nom: t(piece.nom),
+      note: piece.note && t(piece.note),
       id: `complement-${slug(piece.nom)}`,
-      affichage: quantiteTexte ?? piece.quantite?.toString(),
+      affichage: quantiteTexte ? t(quantiteTexte) : piece.quantite?.toString(),
     })),
   },
 ]
@@ -63,21 +74,23 @@ export function Pieces() {
   return (
     <section id="pieces" className="bande pieces">
       <div className="contenu">
-        <h2>La liste des pièces</h2>
+        <h2>{t('La liste des pièces')}</h2>
         <p className="chapeau">
-          <b>{datePrix}.</b> Ils changent : à revérifier avant de commander. Pas de total ici, car la liste mélange
-          prix hors taxes, euros et dollars.
+          <b>{t(datePrix)}.</b>{' '}
+          {t(
+            'Ils changent : à revérifier avant de commander. Pas de total ici, car la liste mélange prix hors taxes, euros et dollars.',
+          )}
         </p>
 
         <div className="outils-liste">
-          <Progression fait={cochees.size} total={total} libelle="articles cochés" />
+          <Progression fait={cochees.size} total={total} libelle={t('articles cochés')} />
           <button
             type="button"
             className="bouton discret"
             aria-pressed={resteSeul}
             onClick={() => setResteSeul((actuel) => !actuel)}
           >
-            Masquer les cochés
+            {t('Masquer les cochés')}
           </button>
           <ToutDecocher onConfirme={vider} desactive={cochees.size === 0} />
         </div>
@@ -91,7 +104,7 @@ export function Pieces() {
                 <header>
                   <h3 id={`groupe-${id}`}>{url ? <LienExterne href={url}>{nom}</LienExterne> : nom}</h3>
                   <span>
-                    {faits} sur {lignes.length}
+                    {t('{fait} sur {total}', { fait: faits, total: lignes.length })}
                   </span>
                   {note && <p>{note}</p>}
                 </header>
@@ -120,28 +133,30 @@ export function Pieces() {
         </div>
 
         <h3 id="a-imprimer" className="sous-titre">
-          Pièces à imprimer
+          {t('Pièces à imprimer')}
         </h3>
         <p className="chapeau">
-          Relevé dans le modèle 3D le 23 décembre 2026. Les masses sont calculées, par pièce, une fois le PLA Aero
-          expansé.
+          {t(
+            'Relevé dans le modèle 3D le 23 décembre 2026. Les masses sont calculées, par pièce, une fois le PLA Aero expansé.',
+          )}
         </p>
         <div className="actions">
           <LienExterne className="bouton plein" href={github.modeles3mf}>
-            Fichiers 3MF sur GitHub
+            {t('Fichiers 3MF sur GitHub')}
           </LienExterne>
           <LienExterne className="bouton discret" href={github.noticeImpression}>
-            Notice d’impression (PDF)
+            {t('Notice d’impression (PDF)')}
           </LienExterne>
         </div>
         <div className="tableaux">
           <TableauImpression />
         </div>
 
-        <h3 className="sous-titre">Longueurs des tubes de carbone</h3>
+        <h3 className="sous-titre">{t('Longueurs des tubes de carbone')}</h3>
         <p className="chapeau">
-          Les tubes et les tiges s’achètent en 1 m. Voici la longueur de chaque morceau, à recouper à l’étape 1 de la
-          notice.
+          {t(
+            'Les tubes et les tiges s’achètent en 1 m. Voici la longueur de chaque morceau, à recouper à l’étape 1 de la notice.',
+          )}
         </p>
         <div className="tableaux seul">
           <TableauCoupes />

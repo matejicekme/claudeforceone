@@ -1,3 +1,5 @@
+import { langue } from '../langue/langue.ts'
+
 /** Identifiant stable tiré d'un libellé : sert de clé aux cases cochées. */
 export function slug(texte: string): string {
   return texte
@@ -27,4 +29,4 @@ export function decouperLiens(note: string): Fragment[] {
     )
 }
 
-export const nombre = (valeur: number) => valeur.toLocaleString('fr-FR')
+export const nombre = (valeur: number) => valeur.toLocaleString(langue === 'en' ? 'en-US' : 'fr-FR')

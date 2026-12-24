@@ -1,4 +1,5 @@
 import { notice } from '../data/notice.ts'
+import { t } from '../langue/langue.ts'
 import gestesBruts from './gestes.json'
 import indexBrut from './pieces.json'
 import type { EtapeAnimee, Geste, PieceIndexee, Temps, Vue } from './types.ts'
@@ -65,12 +66,12 @@ export function nommer(ids: Iterable<string>): string[] {
   for (const id of ids) {
     if (estSticker(id)) stickers = true
     else {
-      const nom = parId.get(id)?.nom ?? id
+      const nom = t(parId.get(id)?.nom ?? id)
       compte.set(nom, (compte.get(nom) ?? 0) + 1)
     }
   }
   const noms = [...compte].map(([nom, nombre]) => (nombre > 1 ? `${nom} (× ${nombre})` : nom))
-  return stickers ? [...noms, 'Stickers de la zone'] : noms
+  return stickers ? [...noms, t('Stickers de la zone')] : noms
 }
 
 export function piecesEtape(numero: number): string[] {
@@ -90,6 +91,11 @@ const COTES: Readonly<Record<string, string>> = {
 
 export function decrire({ ajout, support, depuis, action }: Temps): string {
   const quoi = nommer(ajout)
-  const objet = quoi.length > 2 ? `${quoi.length} pièces` : quoi.join(' et ')
-  return `${ACTIONS[action ?? ''] ?? 'Poser'} : ${objet}, ${COTES[depuis]}, sur ${nommer(support).join(' et ')}`
+  const objet = quoi.length > 2 ? t('{nombre} pièces', { nombre: quoi.length }) : quoi.join(t(' et '))
+  return t('{action} : {objet}, {cote}, sur {support}', {
+    action: t(ACTIONS[action ?? ''] ?? 'Poser'),
+    objet,
+    cote: t(COTES[depuis]),
+    support: nommer(support).join(t(' et ')),
+  })
 }

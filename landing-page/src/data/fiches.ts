@@ -1,4 +1,5 @@
 import { piecesEtape } from '../atelier/deroule.ts'
+import { t } from '../langue/langue.ts'
 import { slug } from '../lib/texte.ts'
 import { notice, phases, titresSecurite } from './notice.ts'
 import type { Etape } from './types.ts'
@@ -12,7 +13,8 @@ export interface Fiche extends Etape {
 }
 
 const versFiche = (genre: 'preparation' | 'etape') => (etape: Etape, index: number): Fiche => ({
-  ...etape,
+  titre: t(etape.titre),
+  texte: t(etape.texte),
   id: `${genre}-${slug(etape.titre)}`,
   ancre: `${genre}-${index + 1}`,
   numero: index + 1,

@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import urlPieces from '../assets/modele/pieces.bin?url'
+import { autreLangue } from '../data/projet.ts'
+import { t } from '../langue/langue.ts'
 import type { Maquette } from './maquette.ts'
 
 const mouvementReduit = () => matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -44,18 +46,21 @@ export function PageMaquette() {
   return (
     <div className="maquette">
       <header>
-        <a href="./">Retour au site</a>
-        <h1>Claude Force ONE en 3D</h1>
+        <a href="./">{t('Retour au site')}</a>
+        <h1>{t('Claude Force ONE en 3D')}</h1>
+        <a href={autreLangue.modele3d} hrefLang={autreLangue.code} lang={autreLangue.code}>
+          {autreLangue.nom}
+        </a>
       </header>
       <main>
         <canvas
           ref={toile}
           role="img"
-          aria-label={eclatee ? 'Vue éclatée de l’avion : toutes les pièces écartées' : 'Avion assemblé, en 3D'}
+          aria-label={t(eclatee ? 'Vue éclatée de l’avion : toutes les pièces écartées' : 'Avion assemblé, en 3D')}
         />
         {!maquette && (
           <p className="maquette-attente" role="status">
-            {indisponible ? 'Le modèle 3D ne peut pas s’afficher sur cet appareil.' : 'Chargement du modèle 3D…'}
+            {t(indisponible ? 'Le modèle 3D ne peut pas s’afficher sur cet appareil.' : 'Chargement du modèle 3D…')}
           </p>
         )}
         <p className="maquette-piece" role="status">
@@ -65,13 +70,13 @@ export function PageMaquette() {
       <footer>
         <div className="maquette-commandes" inert={!maquette}>
           <button type="button" className="bouton maquette-bascule" onClick={basculer}>
-            {eclatee ? 'Vue assemblée' : 'Vue éclatée'}
+            {t(eclatee ? 'Vue assemblée' : 'Vue éclatée')}
           </button>
           <button type="button" className="bouton discret" onClick={() => maquette?.recadrer()}>
-            Recadrer
+            {t('Recadrer')}
           </button>
         </div>
-        <p>Glissez pour tourner, zoomez, touchez une pièce pour voir son nom.</p>
+        <p>{t('Glissez pour tourner, zoomez, touchez une pièce pour voir son nom.')}</p>
       </footer>
     </div>
   )

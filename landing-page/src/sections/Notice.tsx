@@ -11,6 +11,7 @@ import { chapitres, etapes, preparation, type Fiche } from '../data/fiches.ts'
 import { notice } from '../data/notice.ts'
 import { projet } from '../data/projet.ts'
 import { useCoches } from '../hooks/useCoches.ts'
+import { t } from '../langue/langue.ts'
 import { ecrire, lire } from '../lib/stockage.ts'
 import { slug } from '../lib/texte.ts'
 
@@ -81,17 +82,23 @@ export function Notice() {
       <div className="contenu">
         <div className="notice-tete">
           <div>
-            <h2>La notice d’assemblage</h2>
+            <h2>{t('La notice d’assemblage')}</h2>
             <p className="chapeau">
-              {preparation.length} préparations, puis {etapes.length} étapes animées en 3D. L’avion entier se manipule sur{' '}
-              <a href={projet.modele3d}>la page du modèle 3D</a>, assemblé ou éclaté. Pour l’atelier, le{' '}
-              <LienExterne href={projet.manuel}>manuel de montage en HTML</LienExterne> s’ouvre à part et s’enregistre pour être lu hors ligne.
+              {t(
+                '{preparations} préparations, puis {etapes} étapes animées en 3D. L’avion entier se manipule sur',
+                { preparations: preparation.length, etapes: etapes.length },
+              )}{' '}
+              <a href={projet.modele3d}>{t('la page du modèle 3D')}</a>
+              {t(', assemblé ou éclaté. Pour l’atelier, le')}{' '}
+              <LienExterne href={projet.manuel}>{t('manuel de montage en HTML')}</LienExterne>{' '}
+              {t('s’ouvre à part et s’enregistre pour être lu hors ligne.')}
             </p>
             <div className="garde">
-              <h3>Avant de commencer</h3>
+              <h3>{t('Avant de commencer')}</h3>
               <p>
-                Cet avion n’a été ni imprimé, ni testé en vol. Cette notice ne garantit ni sa solidité, ni sa sécurité.
-                Une personne qualifiée doit le vérifier avant le premier vol.
+                {t(
+                  'Cet avion n’a été ni imprimé, ni testé en vol. Cette notice ne garantit ni sa solidité, ni sa sécurité. Une personne qualifiée doit le vérifier avant le premier vol.',
+                )}
               </p>
             </div>
           </div>
@@ -100,20 +107,22 @@ export function Notice() {
             width="1153"
             height="726"
             loading="lazy"
-            alt="Vue 3D sans la verrière : emplacements de la batterie, de la carte de vol et de la fiche d’armement"
+            alt={t(
+              'Vue 3D sans la verrière : emplacements de la batterie, de la carte de vol et de la fiche d’armement',
+            )}
           />
         </div>
         <AlerteStockage gardees={gardees && outils.gardees} />
 
         <section className="outils" aria-labelledby="outils-titre">
-          <h3 id="outils-titre">Outils</h3>
+          <h3 id="outils-titre">{t('Outils')}</h3>
           <ul>
             {notice.outils.map((outil) => {
               const id = `outil-${slug(outil)}`
               return (
                 <li key={id}>
                   <Case id={id} cochee={outils.cochees.has(id)} onBascule={() => outils.basculer(id)}>
-                    {outil}
+                    {t(outil)}
                   </Case>
                 </li>
               )
@@ -123,9 +132,12 @@ export function Notice() {
 
         <section id="phase-preparation" className="preparation" aria-labelledby="preparation-titre">
           <h3 id="preparation-titre" className="titre-chapitre">
-            Préparation{' '}
+            {t('Préparation')}{' '}
             <small>
-              {nombreFaites(preparation)} sur {preparation.length}, avant de lancer les grandes pièces
+              {t('{fait} sur {total}, avant de lancer les grandes pièces', {
+                fait: nombreFaites(preparation),
+                total: preparation.length,
+              })}
             </small>
           </h3>
           <ol>
@@ -140,11 +152,11 @@ export function Notice() {
           </ol>
         </section>
 
-        <h3 className="titre-chapitre montage-titre">Montage</h3>
+        <h3 className="titre-chapitre montage-titre">{t('Montage')}</h3>
         <div className={animee ? 'notice-corps animee' : 'notice-corps'}>
           <aside className="tableau-de-bord">
-            <Progression fait={nombreFaites(etapes)} total={etapes.length} libelle="étapes faites" />
-            <nav aria-label="Chapitres du montage">
+            <Progression fait={nombreFaites(etapes)} total={etapes.length} libelle={t('étapes faites')} />
+            <nav aria-label={t('Chapitres du montage')}>
               {chapitres.map(({ id, titre, fiches }) => {
                 const fait = nombreFaites(fiches)
                 const active = animee && fiches.includes(courante)
@@ -171,11 +183,11 @@ export function Notice() {
             <div className="tableau-de-bord-actions">
               {suivanteAFaire && suivanteAFaire !== courante && (
                 <button type="button" className="bouton plein" onClick={() => allerA(suivanteAFaire)}>
-                  Reprendre : étape {suivanteAFaire.numero}
+                  {t('Reprendre : étape {numero}', { numero: suivanteAFaire.numero })}
                 </button>
               )}
               <button type="button" className="bouton discret" onClick={() => changer({ animee: !animee, etape })}>
-                {animee ? 'Tout afficher en liste' : 'Revenir aux animations'}
+                {t(animee ? 'Tout afficher en liste' : 'Revenir aux animations')}
               </button>
             </div>
             <div className="remise-a-zero">
@@ -194,7 +206,11 @@ export function Notice() {
               >
                 <h3 id={`phase-titre-${id}`} className="titre-chapitre">
                   {titre}{' '}
-                  <small>{animee ? `Étape ${courante.numero} sur ${etapes.length}` : `Étapes ${de} à ${a}`}</small>
+                  <small>
+                    {animee
+                      ? t('Étape {numero} sur {total}', { numero: courante.numero, total: etapes.length })
+                      : t('Étapes {de} à {a}', { de, a })}
+                  </small>
                 </h3>
                 <ol>
                   {fiches.map((fiche) => (
@@ -214,7 +230,8 @@ export function Notice() {
                             lecteur.current?.scrollIntoView({ block: 'start', behavior: 'instant' })
                           }}
                         >
-                          Voir l’animation<span className="invisible"> : {fiche.titre}</span>
+                          {t('Voir l’animation')}
+                          <span className="invisible">{t(' : {titre}', { titre: fiche.titre })}</span>
                         </button>
                       )}
                     </FicheNotice>
@@ -230,7 +247,7 @@ export function Notice() {
                   disabled={position === 0}
                   onClick={() => allerA(etapes[position - 1])}
                 >
-                  Précédente
+                  {t('Précédente')}
                 </button>
                 <button
                   type="button"
@@ -238,7 +255,7 @@ export function Notice() {
                   disabled={position === etapes.length - 1}
                   onClick={() => allerA(etapes[position + 1])}
                 >
-                  Suivante
+                  {t('Suivante')}
                 </button>
               </div>
             )}

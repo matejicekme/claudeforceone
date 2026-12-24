@@ -23,7 +23,7 @@
 }
 .maquette h1 {
   font: 400 clamp(16px, 2.4vw, 22px) / 1.2 var(--titre);
-  text-align: right;
+  text-align: center;
 }
 .maquette main {
   position: relative;

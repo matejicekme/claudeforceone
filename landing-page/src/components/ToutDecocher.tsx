@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { t } from '../langue/langue.ts'
 
 interface Props {
   onConfirme: () => void
@@ -12,14 +13,14 @@ export function ToutDecocher({ onConfirme, desactive }: Props) {
   if (!demande || desactive) {
     return (
       <button type="button" className="bouton discret" disabled={desactive} onClick={() => setDemande(true)}>
-        Tout décocher
+        {t('Tout décocher')}
       </button>
     )
   }
 
   return (
-    <span className="confirmation" role="group" aria-label="Confirmer">
-      Vraiment tout ?
+    <span className="confirmation" role="group" aria-label={t('Confirmer')}>
+      {t('Vraiment tout ?')}
       <button
         type="button"
         className="bouton discret"
@@ -28,10 +29,10 @@ export function ToutDecocher({ onConfirme, desactive }: Props) {
           setDemande(false)
         }}
       >
-        Oui, décocher
+        {t('Oui, décocher')}
       </button>
       <button type="button" className="bouton discret" onClick={() => setDemande(false)}>
-        Non
+        {t('Non')}
       </button>
     </span>
   )

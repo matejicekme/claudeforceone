@@ -18,6 +18,7 @@ import {
   WebGLRenderer,
 } from 'three'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
+import { t } from '../langue/langue.ts'
 import {
   decrire,
   deroule,
@@ -443,11 +444,17 @@ export class LecteurMontage {
   }
 
   private geste(actif: number): string {
-    const t = this.instant
+    const { instant } = this
     if (this.temps[actif]) return decrire(this.temps[actif])
-    if (this.numero === ETAPE_GOUVERNES) return t < 2.1 ? 'Ailerons' : t < 4.2 ? 'Profondeur' : 'Direction'
+    if (this.numero === ETAPE_GOUVERNES) return t(instant < 2.1 ? 'Ailerons' : instant < 4.2 ? 'Profondeur' : 'Direction')
     if (this.numero === ETAPE_OUVERTURE) {
-      return t < 1.6 ? 'Tirer les 2 goupilles' : t < 3.7 ? 'Lever l’arrière, dégager la verrière' : 'Sortir la batterie'
+      return t(
+        instant < 1.6
+          ? 'Tirer les 2 goupilles'
+          : instant < 3.7
+            ? 'Lever l’arrière, dégager la verrière'
+            : 'Sortir la batterie',
+      )
     }
     return ''
   }

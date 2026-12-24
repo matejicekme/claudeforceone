@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import { sections } from '../data/projet.ts'
+import { autreLangue, sections } from '../data/projet.ts'
+import { t } from '../langue/langue.ts'
 
 /** Barre de liens sur grand écran, menu déroulant quand elle ne tient plus en largeur. */
 export function Navigation() {
@@ -28,7 +29,7 @@ export function Navigation() {
   }, [ouvert])
 
   return (
-    <nav ref={menu} className="navigation" aria-label="Sections de la page">
+    <nav ref={menu} className="navigation" aria-label={t('Sections de la page')}>
       <button
         ref={bouton}
         type="button"
@@ -37,7 +38,7 @@ export function Navigation() {
         aria-controls="navigation-liens"
         onClick={() => setOuvert((actuel) => !actuel)}
       >
-        Menu
+        {t('Menu')}
         <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
           <path d={ouvert ? 'M6 6 18 18M18 6 6 18' : 'M4 7h16M4 12h16M4 17h16'} />
         </svg>
@@ -45,9 +46,12 @@ export function Navigation() {
       <div id="navigation-liens" className={ouvert ? 'navigation-piste ouverte' : 'navigation-piste'}>
         {sections.map(({ id, titre }) => (
           <a key={id} href={`#${id}`} onClick={() => setOuvert(false)}>
-            {titre}
+            {t(titre)}
           </a>
         ))}
+        <a className="navigation-langue" href={autreLangue.accueil} hrefLang={autreLangue.code} lang={autreLangue.code}>
+          {autreLangue.nom}
+        </a>
       </div>
     </nav>
   )

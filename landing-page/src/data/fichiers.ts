@@ -5,6 +5,8 @@ export const fichiers = {
   manuel: 'instructions/Claude_Force_ONE_manuel_de_montage.html',
 } as const
 
-/** Pages publiées à côté de l'accueil, voir vite.config.ts. */
-export const PAGE_MANUEL = 'manuel-de-montage.html'
-export const PAGE_MODELE = 'modele-3d.html'
+/** Pages publiées, dans chaque langue, voir vite.config.ts. */
+export const pages = {
+  fr: { accueil: '', modele: 'modele-3d.html', manuel: 'manuel-de-montage.html' },
+  en: { accueil: 'en/', modele: 'en/3d-model.html', manuel: 'en/assembly-manual.html' },
+} as const

@@ -1,0 +1,266 @@
+[
+  [
+    "<html lang=\"fr\">",
+    "<html lang=\"en\">"
+  ],
+  [
+    "<title>Claude Force ONE, manuel de montage</title>",
+    "<title>Claude Force ONE, assembly manual</title>"
+  ],
+  [
+    "Manuel de montage de Claude Force ONE, un avion RC de voltige de 1600 mm imprimé en 3D. Quarante étapes avec une animation 3D pour chacune, préparation, outils et achats à cocher. Page blanche, rouge et or, à suivre au téléphone dans l'atelier ou à imprimer.",
+    "Assembly manual for Claude Force ONE, a 1600 mm 3D-printed aerobatic RC airplane. Forty steps, each with a 3D animation, plus preparation, tools and a shopping checklist. White, red and gold page, to follow on a phone in the workshop or to print."
+  ],
+  [
+    "<p class=\"sous\">Manuel de montage</p>",
+    "<p class=\"sous\">Assembly manual</p>"
+  ],
+  [
+    "Un avion RC de voltige de 1600 mm, à imprimer et à assembler en 40 étapes. Chaque geste est animé en 3D.",
+    "A 1600 mm aerobatic RC airplane, to print and assemble in 40 steps. Every action is animated in 3D."
+  ],
+  [
+    ">Commencer le montage<",
+    ">Start the assembly<"
+  ],
+  [
+    ">Préparer l'atelier<",
+    ">Prepare the workshop<"
+  ],
+  [
+    "L'avion terminé, vu de trois quarts",
+    "The finished airplane, three-quarter view"
+  ],
+  [
+    "À lire avant tout.",
+    "Read this first."
+  ],
+  [
+    "Cet avion a été conçu et calculé, mais ni imprimé ni essayé en vol. Faites vérifier le montage par une personne qualifiée avant le premier vol. Droite et gauche sont celles du pilote, assis dans l'avion.",
+    "This airplane has been designed and calculated, but neither printed nor flight-tested. Have the assembly checked by a qualified person before the first flight. Right and left are the pilot's, sitting in the airplane."
+  ],
+  [
+    "Montage pas à pas",
+    "Step-by-step assembly"
+  ],
+  [
+    "Animation 3D de l'étape",
+    "3D animation of the step"
+  ],
+  [
+    "Chargement du modèle 3D…",
+    "Loading the 3D model…"
+  ],
+  [
+    "Trajet des fils schématique",
+    "Wire routing is schematic"
+  ],
+  [
+    "type=\"button\">Lire<",
+    "type=\"button\">Play<"
+  ],
+  [
+    "Avancement de l'animation",
+    "Animation progress"
+  ],
+  [
+    "aria-label=\"Vitesse\"",
+    "aria-label=\"Speed\""
+  ],
+  [
+    ">Lent<",
+    ">Slow<"
+  ],
+  [
+    ">Rapide<",
+    ">Fast<"
+  ],
+  [
+    ">Voir à travers<",
+    ">See through<"
+  ],
+  [
+    ">Recadrer<",
+    ">Reset view<"
+  ],
+  [
+    "Étape à risque : lisez tout avant de commencer.",
+    "Risky step: read everything before you start."
+  ],
+  [
+    "Pièces de cette étape",
+    "Parts for this step"
+  ],
+  [
+    ">Étape faite<",
+    ">Step done<"
+  ],
+  [
+    "Changer d'étape",
+    "Change step"
+  ],
+  [
+    ">Précédente<",
+    ">Previous<"
+  ],
+  [
+    ">Suivante<",
+    ">Next<"
+  ],
+  [
+    ">Toutes les étapes<",
+    ">All steps<"
+  ],
+  [
+    ">Avant de monter<",
+    ">Before assembly<"
+  ],
+  [
+    "À faire pendant que les pièces s'impriment.",
+    "To do while the parts are printing."
+  ],
+  [
+    ">Outils<",
+    ">Tools<"
+  ],
+  [
+    ">Liste des achats<",
+    ">Shopping list<"
+  ],
+  [
+    "Prix et stocks relevés les 22 et 23 décembre 2026, à vérifier avant de commander.",
+    "Prices and stock as seen on December 22 and 23, 2026, check them before ordering."
+  ],
+  [
+    "Les chiffres sont des estimations de calcul. L'immatriculation F-IXME est décorative et ne remplace pas un marquage obligatoire.",
+    "The figures are calculated estimates. The F-IXME registration is decorative and does not replace mandatory marking."
+  ],
+  [
+    "Projet personnel, sans lien avec Anthropic.",
+    "Personal project, not affiliated with Anthropic."
+  ],
+  [
+    "\"Sous-ensembles sur \\xE9tabli\"",
+    "\"Bench subassemblies\""
+  ],
+  [
+    "\"Fuselage et verri\\xE8re\"",
+    "\"Fuselage and canopy\""
+  ],
+  [
+    "[\"Queue\",11",
+    "[\"Tail\",11"
+  ],
+  [
+    "[\"Ailes\",18",
+    "[\"Wings\",18"
+  ],
+  [
+    "[\"Train\",24",
+    "[\"Landing gear\",24"
+  ],
+  [
+    "\"\\xC9lectronique\"",
+    "\"Electronics\""
+  ],
+  [
+    "\"Essais sans h\\xE9lice\"",
+    "\"Tests without propeller\""
+  ],
+  [
+    "\"Montage au terrain\"",
+    "\"Assembly at the field\""
+  ],
+  [
+    "\"H\\xE9lice, armement, entretien\"",
+    "\"Propeller, arming, maintenance\""
+  ],
+  [
+    "glue:\"Coller\",screw:\"Visser\",press:\"Emmancher\"",
+    "glue:\"Glue\",screw:\"Screw\",press:\"Press on\""
+  ],
+  [
+    "\"par l'avant\"",
+    "\"from the front\""
+  ],
+  [
+    "\"par l'arri\\xE8re\"",
+    "\"from the rear\""
+  ],
+  [
+    "\"par la gauche\"",
+    "\"from the left\""
+  ],
+  [
+    "\"par la droite\"",
+    "\"from the right\""
+  ],
+  [
+    "\"par le dessus\"",
+    "\"from above\""
+  ],
+  [
+    "\"par le dessous\"",
+    "\"from below\""
+  ],
+  [
+    "\"Stickers de la zone\"",
+    "\"Stickers for this area\""
+  ],
+  [
+    "`\\xC9tape ${r} faite`",
+    "`Step ${r} done`"
+  ],
+  [
+    "${i} \\xE9tape${i>1?\"s\":\"\"} sur ${fe.steps.length} faite${i>1?\"s\":\"\"}",
+    "${i} of ${fe.steps.length} steps done"
+  ],
+  [
+    "${t} sur ${fe.buy.length} coch\\xE9s",
+    "${t} of ${fe.buy.length} ticked"
+  ],
+  [
+    "${s[0]}, \\xE9tape ${i} sur ${fe.steps.length}",
+    "${s[0]}, step ${i} of ${fe.steps.length}"
+  ],
+  [
+    "\"Rejouer\":\"Lire\"",
+    "\"Replay\":\"Play\""
+  ],
+  [
+    "\"Poser\"} : ${",
+    "\"Fit\"}: ${"
+  ],
+  [
+    "${e.length} pi\\xE8ces",
+    "${e.length} parts"
+  ],
+  [
+    ".join(\" et \")",
+    ".join(\" and \")"
+  ],
+  [
+    "]}, sur ${",
+    "]}, onto ${"
+  ],
+  [
+    "\"Ailerons\":Et.t<4.2?\"Profondeur\":\"Direction\"",
+    "\"Ailerons\":Et.t<4.2?\"Elevator\":\"Rudder\""
+  ],
+  [
+    "\"Tirer les 2 goupilles\"",
+    "\"Pull the 2 pins\""
+  ],
+  [
+    "\"Lever l'arri\\xE8re, d\\xE9gager la verri\\xE8re\"",
+    "\"Lift the rear, clear the canopy\""
+  ],
+  [
+    "\"Sortir la batterie\"",
+    "\"Take the battery out\""
+  ],
+  [
+    "L'animation 3D ne peut pas s'afficher sur cet appareil. Les consignes \\xE9crites restent compl\\xE8tes.",
+    "The 3D animation cannot be shown on this device. The written instructions are still complete."
+  ]
+]

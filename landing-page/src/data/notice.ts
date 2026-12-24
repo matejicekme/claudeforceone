@@ -1,3 +1,4 @@
+import { t } from '../langue/langue.ts'
 import brut from './notice.json'
 import type { Notice, Phase } from './types'
 
@@ -22,7 +23,7 @@ const debuts = [
 
 export const phases: readonly Phase[] = debuts.map(({ id, titre, premiere }, index) => {
   const suivante = debuts[index + 1]
-  return { id, titre, de: numero(premiere), a: suivante ? numero(suivante.premiere) - 1 : notice.etapes.length }
+  return { id, titre: t(titre), de: numero(premiere), a: suivante ? numero(suivante.premiere) - 1 : notice.etapes.length }
 })
 
 /** Fiches signalées « Sécurité ». Le signalement s'ajoute au texte d'origine, il ne le remplace pas. */

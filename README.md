@@ -1,5 +1,7 @@
 # Claude Force ONE
 
+**In English:** a 1600 mm aerobatic RC airplane to 3D print, neither printed nor flight-tested to date. See the [website](https://www.claudeforceone.com/en/), the [3D model](https://www.claudeforceone.com/en/3d-model.html) and the [assembly manual](https://www.claudeforceone.com/en/assembly-manual.html). The printing guide (PDF) and the 3MF file names are in French.
+
 Un avion RC de voltige de 1600 mm d'envergure, à imprimer en 3D.
 
 **[Voir le site](https://www.claudeforceone.com/)** : démarche, chiffres, liste des pièces et notice d'assemblage animée.

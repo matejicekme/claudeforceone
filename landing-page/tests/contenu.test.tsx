@@ -5,7 +5,7 @@ import { App } from '../src/App.tsx'
 import { deroule, estSticker, gestes, piecesEtape, pieces } from '../src/atelier/deroule.ts'
 import { vues } from '../src/atelier/vues.ts'
 import { phases, titresSecurite } from '../src/data/notice.ts'
-import { fichiers, PAGE_MODELE } from '../src/data/fichiers.ts'
+import { fichiers, pages } from '../src/data/fichiers.ts'
 import { github, projet } from '../src/data/projet.ts'
 import { ecartDe } from '../src/maquette/eclate.ts'
 import { decouperLiens, phrases } from '../src/lib/texte.ts'
@@ -144,7 +144,7 @@ describe('page', () => {
     const liens = [...page.querySelectorAll('a')].map((lien) => lien.getAttribute('href'))
     for (const url of [...Object.values(github), projet.manuel, projet.modele3d]) expect(liens).toContain(url)
     for (const chemin of Object.values(fichiers)) expect(existsSync(`../${chemin}`), chemin).toBe(true)
-    expect(existsSync(PAGE_MODELE)).toBe(true)
+    for (const { modele } of Object.values(pages)) expect(existsSync(modele), modele).toBe(true)
   })
 
   it('dit que l’avion n’a pas volé et n’est pas affilié', () => {
@@ -156,8 +156,11 @@ describe('page', () => {
   })
 })
 
-describe('partage social', () => {
-  const tete = new DOMParser().parseFromString(readFileSync('index.html', 'utf8'), 'text/html')
+describe.each([
+  ['index.html', 'étapes'],
+  ['en/index.html', 'steps'],
+])('partage social de %s', (fichier, etapes) => {
+  const tete = new DOMParser().parseFromString(readFileSync(fichier, 'utf8'), 'text/html')
   const balise = (nom: string) => tete.querySelector(`meta[property="${nom}"]`)?.getAttribute('content') ?? ''
 
   it('pointe vers une image qui existe, aux dimensions annoncées', () => {
@@ -170,7 +173,7 @@ describe('partage social', () => {
   })
 
   it('annonce le bon nombre d’étapes', () => {
-    expect(balise('og:description')).toContain(`${source.steps.length} étapes`)
+    expect(balise('og:description')).toMatch(new RegExp(`\\b${source.steps.length} .*${etapes}`))
   })
 })
 

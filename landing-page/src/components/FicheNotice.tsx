@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import type { Fiche } from '../data/fiches.ts'
+import { t } from '../langue/langue.ts'
 import { phrases } from '../lib/texte.ts'
 import { Case } from './Case.tsx'
 
@@ -24,14 +25,14 @@ export function FicheNotice({ fiche, cochee, onBascule, cachee = false, children
       </span>
       <div>
         <h4>{titre}</h4>
-        {securite && <span className="etiquette">Sécurité</span>}
+        {securite && <span className="etiquette">{t('Sécurité')}</span>}
         <p>
           {phrases(texte).map((phrase, index) => (
             <span key={index}>{phrase}</span>
           ))}
         </p>
         {pieces.length > 0 && (
-          <ul className="fiche-pieces" aria-label="Pièces de cette étape">
+          <ul className="fiche-pieces" aria-label={t('Pièces de cette étape')}>
             {pieces.map((piece) => (
               <li key={piece}>{piece}</li>
             ))}
@@ -39,7 +40,8 @@ export function FicheNotice({ fiche, cochee, onBascule, cachee = false, children
         )}
         <div className="fiche-actions">
           <Case id={`fait-${id}`} cochee={cochee} onBascule={onBascule}>
-            Fait<span className="invisible"> : {titre}</span>
+            {t('Fait')}
+            <span className="invisible">{t(' : {titre}', { titre })}</span>
           </Case>
           {children}
         </div>
