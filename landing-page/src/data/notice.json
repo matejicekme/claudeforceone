@@ -14,7 +14,7 @@
     },
     {
       "titre": "Régler le PLA Aero et le trancheur",
-      "texte": "245 °C et débit 0,6 : la paroi pèse environ 0,73 g/cm³. Ailes, gouvernes et fuselage : 1 paroi, 0 couche pleine dessus et dessous, remplissage gyroïde. Supports activés seulement pour gouvernes, carénages et trappes. Peser le premier panneau d'aile intérieur : environ 105 g attendus."
+      "texte": "245 °C et débit 0,6 : la paroi pèse environ 0,73 g/cm³. Ailes, gouvernes et fuselage : 1 paroi, 0 couche pleine dessus et dessous, remplissage gyroïde. Aucun support en PLA Aero : des voiles internes portent les logements. Refuser toute réparation du maillage. Peser le premier panneau d'aile intérieur : environ 105 g attendus."
     },
     {
       "titre": "Imprimer les pneus en TPU 95A",
@@ -60,7 +60,7 @@
     },
     {
       "titre": "Coller le couple et la cale de train",
-      "texte": "Il porte les chocs du train jusqu'aux vis des ailes. 4 écrous nylon M2,5 dans leurs logements, une goutte de cyano sur les pans. Enfiler le couple par l'avant du tronçon, époxy sur le fond et les flancs. Puis la cale par-dessous, époxy vers le couple. Aligner avec les 4 vis nylon et le tube d'aile de 20 mm le temps de la prise, puis les retirer."
+      "texte": "Il porte les chocs du train jusqu'aux vis des ailes. Couper d'abord les 3 languettes d'impression de la fenêtre, sous le fuselage. 4 écrous nylon M2,5 dans leurs logements, une goutte de cyano sur les pans. Enfiler le couple par l'avant du tronçon, époxy sur le fond et les flancs. Puis la cale par-dessous, époxy vers le couple. Aligner avec les 4 vis nylon et le tube d'aile de 20 mm le temps de la prise, puis les retirer."
     },
     {
       "titre": "Coller les ancrages arrière du verrou",
@@ -76,7 +76,7 @@
     },
     {
       "titre": "Équiper la verrière",
-      "texte": "Coller à l'époxy les 2 boîtiers dans leurs fenêtres, au ras de la peau, et les 2 crochets sur leurs semelles, langue vers l'avant. Coller un joint mousse de 1,5 mm sur les longerons, pas sur les ancrages. Essai à blanc : les yeux passent sans frotter."
+      "texte": "Couper les 2 languettes d'impression de chaque fenêtre. Coller à l'époxy les 2 boîtiers dans ces fenêtres, au ras de la peau, et les 2 crochets sur leurs semelles, langue vers l'avant. Coller un joint mousse de 1,5 mm sur les longerons, pas sur les ancrages. Essai à blanc : les yeux passent sans frotter."
     },
     {
       "titre": "Coller les stickers du fuselage",
@@ -88,7 +88,7 @@
     },
     {
       "titre": "Articuler stabilisateur et profondeur",
-      "texte": "Charnières à axe : 3 par côté. Couper les tiges : 17 mm depuis l'axe côté gouverne, et côté fixe à la profondeur mesurée du trou. Vaseline sur l'articulation, époxy seulement sur les tiges. L'axe de charnière doit rester au centre du nez arrondi. Débattement libre de 25° avant de coller."
+      "texte": "Couper les 2 languettes d'impression de la fente, à gauche, et y coller le guignol. Charnières à axe : 3 par côté. Couper les tiges : 17 mm depuis l'axe côté gouverne, et côté fixe à la profondeur mesurée du trou. Vaseline sur l'articulation, époxy seulement sur les tiges. L'axe de charnière doit rester au centre du nez arrondi. Débattement libre de 25° avant de coller."
     },
     {
       "titre": "Enfiler tubes et stabilisateurs",
@@ -96,7 +96,7 @@
     },
     {
       "titre": "Poser la gouverne de direction",
-      "texte": "4 charnières, dont une dans l'étambot, tiges coupées de même. Présenter à sec, puis coller les tiges."
+      "texte": "Couper les 2 languettes d'impression de la fente et y coller le guignol. 4 charnières, dont une dans l'étambot, tiges coupées de même. Présenter à sec, puis coller les tiges."
     },
     {
       "titre": "Visser les servos de queue",
@@ -116,7 +116,7 @@
     },
     {
       "titre": "Assembler l'aileron gauche",
-      "texte": "Les 3 tronçons sur le jonc de 4 mm, à plat, sans vrillage. Guignol collé dans sa fente. 6 charnières, 2 par tronçon. Couper les tiges : 17 mm depuis l'axe côté gouverne, et côté fixe à la profondeur mesurée du trou."
+      "texte": "Les 3 tronçons sur le jonc de 4 mm, à plat, sans vrillage. Couper les 2 languettes d'impression de la fente, puis y coller le guignol. 6 charnières, 2 par tronçon. Couper les tiges : 17 mm depuis l'axe côté gouverne, et côté fixe à la profondeur mesurée du trou."
     },
     {
       "titre": "Coller l'aile droite sur son tube",
@@ -124,7 +124,7 @@
     },
     {
       "titre": "Assembler l'aileron droit",
-      "texte": "Les 3 tronçons sur le jonc de 4 mm, à plat, sans vrillage. Guignol collé dans sa fente. 6 charnières, 2 par tronçon. Couper les tiges : 17 mm depuis l'axe côté gouverne, et côté fixe à la profondeur mesurée du trou."
+      "texte": "Les 3 tronçons sur le jonc de 4 mm, à plat, sans vrillage. Couper les 2 languettes d'impression de la fente, puis y coller le guignol. 6 charnières, 2 par tronçon. Couper les tiges : 17 mm depuis l'axe côté gouverne, et côté fixe à la profondeur mesurée du trou."
     },
     {
       "titre": "Coller les stickers des ailes et de la queue",

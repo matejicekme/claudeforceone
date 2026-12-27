@@ -17,6 +17,11 @@ export const versions: readonly Version[] = [
     date: '2026-12-27',
     changements: [
       {
+        titre: 'Plus d’impression dans le vide',
+        texte:
+          'De fines cloisons à 45° portent maintenant les charnières, les logements de servo, les tubes et les fentes. Les pièces en PLA Aero s’impriment sans support, gouvernes et carénages compris. Contrôlé couche par couche au tranchage, pas encore imprimé. Masse calculée : 3,85 kg, centrage 28,5 %.',
+      },
+      {
         titre: 'Moteur Dualsky ECO 4120C V2',
         texte:
           'Il remplace le PROPDRIVE V2 4258, presque introuvable. Le support accepte maintenant plusieurs moteurs, avec une cale imprimée. Masse calculée : 3,84 kg, centrage 28,1 %.',
@@ -36,7 +41,8 @@ export const versions: readonly Version[] = [
       },
       { titre: 'Notes de version', texte: 'Cette section, qui reprend aussi les étapes précédentes.' },
     ],
-    aReimprimer: 'Support moteur et porte-cône. La cale moteur est une nouvelle pièce.',
+    aReimprimer:
+      'Support moteur et porte-cône, et la cale moteur qui est nouvelle. Les pièces en PLA Aero et les trappes de servo ont une nouvelle version. Celles déjà imprimées et saines restent utilisables, à deux paires près : fuselage avant et capot, aile médiane et trappe de servo doivent être de la même version.',
   },
   {
     date: '2026-12-24',
