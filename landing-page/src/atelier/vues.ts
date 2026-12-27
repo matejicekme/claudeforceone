@@ -4,7 +4,7 @@ import type { Vue } from './types.ts'
 export const vues: Readonly<Record<string, Vue>> = {
   "Couper les tubes et joncs carbone": { cameras: { 0: [0.25, -0.6, 0.75] } },
   "Coller l'anneau écrous dans le nez": { cameras: { 0: [0.55, 0.75, 0.35] }, transparence: true },
-  "Visser le moteur sur son support": { cameras: { 0: [0.75, -0.65, 0.3] } },
+  "Visser le moteur, sa cale et son support": { cameras: { 0: [0.75, -0.65, 0.3] } },
   "Poser les gâches avant de la verrière": { cameras: { 0: [0.4, 0.75, 0.55] }, transparence: true },
   "Coller le couple et la cale de train": { cameras: { 0: [0.65, -0.7, 0.3], 1: [0.65, -0.7, -0.35] }, transparence: true },
   "Coller les ancrages arrière du verrou": { cameras: { 0: [0.4, -0.65, 0.7] }, transparence: true },

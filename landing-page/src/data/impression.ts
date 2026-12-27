@@ -1,4 +1,4 @@
-/** Relevé dans le modèle 3D le 23/12/2026. Masses calculées, en grammes par pièce. */
+/** Relevé dans le modèle 3D le 27/12/2026. Masses calculées, en grammes par pièce. */
 export interface PieceImprimee {
   nom: string
   nombre: number
@@ -43,7 +43,8 @@ export const lots: readonly LotImpression[] = [
     matiere: 'PETG',
     total: 'environ 600 g',
     pieces: [
-      { nom: 'Support moteur', nombre: 1, masse: 48.2, parois: 3, remplissage: 100 },
+      { nom: 'Support moteur', nombre: 1, masse: 55, parois: 3, remplissage: 100 },
+      { nom: 'Cale moteur', nombre: 1, masse: 15, parois: 4, remplissage: 100 },
       { nom: 'Anneau écrous moteur', nombre: 1, masse: 40.1, parois: 3, remplissage: 100 },
       { nom: 'Platine batterie', nombre: 1, masse: 45.3, parois: 3, remplissage: 25 },
       { nom: 'Platine carte de vol', nombre: 1, masse: 29.4, parois: 3, remplissage: 25 },
@@ -53,7 +54,7 @@ export const lots: readonly LotImpression[] = [
       { nom: 'Béquille de queue', nombre: 1, masse: 15.3, parois: 5, remplissage: 100 },
       { nom: 'Jante de roulette', nombre: 1, masse: 2.4, parois: 4, remplissage: 100 },
       { nom: 'Cône d’hélice', nombre: 1, masse: 43.7, parois: 4, remplissage: 30 },
-      { nom: 'Porte-cône', nombre: 1, masse: 10.7, parois: 6, remplissage: 100 },
+      { nom: 'Porte-cône', nombre: 1, masse: 10, parois: 6, remplissage: 100 },
       { nom: 'Nervure d’emplanture', nombre: 2, masse: 34.9, parois: 3, remplissage: 25 },
       { nom: 'Trappe de servo', nombre: 2, masse: 16.1, parois: 3, remplissage: 25 },
       { nom: 'Support de fiche d’armement', nombre: 1, masse: 6.7, parois: 3, remplissage: 25 },
@@ -81,7 +82,7 @@ export interface Coupe {
   longueur: number
 }
 
-/** Longueurs relevées dans le modèle 3D le 23/12/2026, en millimètres. */
+/** Longueurs relevées dans le modèle 3D le 27/12/2026, en millimètres. */
 export const coupes: readonly Coupe[] = [
   { section: 'Tube 20 × 17', usage: 'Clé d’aile', nombre: 1, longueur: 1000 },
   { section: 'Tube 10 × 8', usage: 'Tube arrière d’aile', nombre: 2, longueur: 700 },

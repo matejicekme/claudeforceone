@@ -1,6 +1,6 @@
 import type { Boutique, Complement } from './types'
 
-export const datePrix = 'Prix et stocks relevés les 22 et 23 décembre 2026'
+export const datePrix = 'Prix et stocks relevés du 22 au 27 décembre 2026'
 
 export const boutiques: readonly Boutique[] = [
   {
@@ -8,7 +8,6 @@ export const boutiques: readonly Boutique[] = [
     nom: 'HobbyKing',
     url: 'https://hobbyking.com/',
     articles: [
-      'Moteur, référence HobbyKing',
       'Variateur, référence HobbyKing',
       'Servos, référence HobbyKing',
       'Batterie, référence HobbyKing',
@@ -21,6 +20,7 @@ export const boutiques: readonly Boutique[] = [
     nom: 'Flash RC',
     url: 'https://www.flashrc.com/',
     articles: [
+      'Moteur, référence Flash RC',
       'Hélice du moteur retenu',
       'Connecteurs XT90',
       'Charnières à axe MP JET 4,5 × 70 mm',
@@ -75,11 +75,13 @@ export const boutiques: readonly Boutique[] = [
       'Vis M4 × 45, rondelles et écrou freiné',
       'Vis nylon M2,5 × 30 et écrous nylon',
       'Rondelles, écrou et écrou freiné M5',
-      'Vis M3 × 10',
+      'Vis M3 × 30, classe 8.8 ou 12.9',
       'Vis M3 × 16 et écrous freinés M3',
       'Vis M3 × 25, écrou freiné et rondelles',
       'Vis M3 × 20, écrou freiné et rondelle large',
-      'Écrou freiné au filetage du porte-hélice',
+      'Écrou bas M8 au pas du moteur',
+      'Entretoises alu M4, 8 × 12 mm, lisses',
+      'Vis à œil M5 × 40, DIN 444 forme B',
       'Vis autotaraudeuses M3 × 8',
       'Vis autotaraudeuses M3 × 10',
       'Vis autotaraudeuses M2 × 8',
@@ -109,7 +111,7 @@ export const boutiques: readonly Boutique[] = [
  * Toutes viennent de la note de l'article.
  */
 export const quantites: Readonly<Record<string, string>> = {
-  'Moteur, référence HobbyKing': '1',
+  'Moteur, référence Flash RC': '1',
   'Variateur, référence HobbyKing': '1',
   'Servos, référence HobbyKing': '4',
   'Batterie, référence HobbyKing': '1',
@@ -131,21 +133,6 @@ export const quantites: Readonly<Record<string, string>> = {
 
 /** Pièces présentes dans le modèle 3D ou citées par la notice, mais absentes de sa liste d'achats. */
 export const complements: readonly Complement[] = [
-  {
-    nom: 'Entretoises aluminium lisses 8 × 4,2 mm, longueur 12 mm',
-    quantite: 4,
-    note: 'Entre le support moteur et le nez, étape 3.',
-  },
-  {
-    nom: 'Vis à œil DIN 444 M5 × 40, inox',
-    quantite: 2,
-    note: 'Verrou de verrière, étape 6. Mesurer l’œil reçu avant d’imprimer.',
-  },
-  {
-    nom: 'Joncs carbone 4 mm, en 1 m',
-    quantiteTexte: '3 en tout',
-    note: 'La liste en compte 1, pour les pions. Ailerons, stabilisateur et tringles de queue en demandent 2 de plus, d’après les longueurs du modèle 3D.',
-  },
   { nom: 'Palonniers de servo', quantite: 2, note: 'Pour la queue. Regarder d’abord dans la boîte des servos.' },
   { nom: 'Radio ELRS', quantite: 1, note: 'Demandée par le récepteur.' },
   { nom: 'Chargeur équilibreur LiPo 6S', quantite: 1, note: 'Réglable à 4 A au plus, étape 40.' },

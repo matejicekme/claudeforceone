@@ -8,7 +8,7 @@ Un avion RC de voltige de 1600 mm d'envergure, à imprimer en 3D.
 
 ![Vue 3D de l'avion](landing-page/src/assets/avion/iso.webp)
 
-> **L'avion n'a été ni imprimé, ni testé en vol au 23 décembre 2026.** Les chiffres sont des estimations. Une personne qualifiée doit le vérifier avant le premier vol.
+> **L'avion n'a été ni imprimé, ni testé en vol au 27 décembre 2026.** Les chiffres sont des estimations. Une personne qualifiée doit le vérifier avant le premier vol.
 
 ## Contenu
 

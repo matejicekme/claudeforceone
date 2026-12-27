@@ -7,17 +7,17 @@ export interface Chiffre {
 
 export const chiffres: readonly Chiffre[] = [
   { valeur: '1600', unite: 'mm', libelle: 'Envergure', note: 'Ailes démontables.' },
-  { valeur: '3,83', unite: 'kg', libelle: 'Masse prête à voler' },
+  { valeur: '3,84', unite: 'kg', libelle: 'Masse prête à voler' },
   { valeur: '49,6', unite: 'dm²', libelle: 'Surface alaire', note: 'Soit environ 77 g/dm².' },
   { valeur: '10', libelle: 'Finesse maximale', note: 'Environ.' },
-  { valeur: '28,4', unite: '%', libelle: 'Centrage', note: 'De la corde moyenne.' },
-  { valeur: '8', unite: '%', libelle: 'Marge de stabilité', note: 'Environ. C’est vif pour un premier vol.' },
+  { valeur: '28,1', unite: '%', libelle: 'Centrage', note: 'De la corde moyenne.' },
+  { valeur: '8,3', unite: '%', libelle: 'Marge de stabilité', note: 'Environ. C’est vif pour un premier vol.' },
 ]
 
 export const poussee = {
-  poids: { grammes: 3830, affichage: '3830 g' },
-  poussee: { grammes: 4439, affichage: '4439 g' },
-  note: 'Poussée annoncée par le fabricant, en 6S avec une hélice 14x7. Soit environ 1,16 fois le poids.',
+  poids: { grammes: 3840, affichage: '3840 g' },
+  poussee: { grammes: 4714, affichage: '4714 g' },
+  note: 'Poussée annoncée par le fabricant, en 6S avec une hélice 14x7. Soit environ 1,23 fois le poids.',
 }
 
 export interface Repere {
@@ -38,6 +38,7 @@ export const vitesses: { max: number; reperes: readonly Repere[]; note: string }
 export const solidite: readonly string[] = [
   'Clé d’aile : marge calculée d’environ 2,5 à 8 g, si le tube tient 400 MPa.',
   'Fixation du train : marge calculée de 2,05 pour une cible de 2, sur un atterrissage dur à 340 N par roue, avec une impression correcte.',
+  'Support moteur : marge calculée de 2,17 pour une cible de 2, à pleine poussée avec une secousse de 10 g.',
   'Des vis en nylon sont prévues pour casser avant le fuselage. Le train acheté n’a pas été testé.',
 ]
 

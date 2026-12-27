@@ -20,7 +20,7 @@ const site =
 export const projet = {
   manuel: `${site}${pages[langue].manuel}`,
   modele3d: `${site}${pages[langue].modele}`,
-  etat: 'Ni imprimé, ni testé en vol au 23 décembre 2026.',
+  etat: 'Ni imprimé, ni testé en vol au 27 décembre 2026.',
 } as const
 
 const autre = langue === 'en' ? 'fr' : 'en'

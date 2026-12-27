@@ -34,7 +34,7 @@
     },
     {
       "titre": "Vérifier le moteur reçu",
-      "texte": "Son plan n'est pas publié. Le support accepte des vis M3 sur 19 à 29 mm d'entraxe. Mesurer la longueur et l'axe, puis contrôler que le cône dépasse du capot."
+      "texte": "Avant d'imprimer le support, la cale et le porte-cône. Dualsky : 4 vis M3 sur 30 mm d'entraxe, axe d'hélice de 8 mm, appui d'hélice à 57 mm de l'embase. Mesurer la profondeur des trous M3 : la vis ne doit pas toucher le bobinage. Le support accepte 25 à 31 mm d'entraxe, et la cale se règle pour garder l'hélice à 72 mm du support."
     },
     {
       "titre": "Mesurer la prise XT90-S",
@@ -51,8 +51,8 @@
       "texte": "Coller d'abord 4 écrous freinés M4 dans l'anneau, une pointe de cyano sur les pans seulement. Puis l'anneau par l'arrière du tronçon, époxy sur tout le tour. Le serrer avec les 4 vis M4 et leurs entretoises pendant la prise."
     },
     {
-      "titre": "Visser le moteur sur son support",
-      "texte": "Sur établi : vis M3 et rondelles larges par l'arrière, frein filet moyen, sans toucher le bobinage. Puis 4 entretoises alu dans le nez, et 4 vis M4 × 30 avec rondelles, serrées à 0,5 N·m. Le métal doit porter, pas le PLA."
+      "titre": "Visser le moteur, sa cale et son support",
+      "texte": "Croix fournie non utilisée. Présenter les vis M3 à la main : elles prennent 5 mm environ, sans toucher le bobinage. Frein filet moyen, rondelles larges, 0,5 N·m. L'axe arrière tourne librement. Puis 4 entretoises alu dans le nez, et 4 vis M4 × 30 avec rondelles, à 0,5 N·m. Le métal doit porter, pas le PLA."
     },
     {
       "titre": "Poser les gâches avant de la verrière",
@@ -188,7 +188,7 @@
     },
     {
       "titre": "Monter l'hélice, fiche retirée",
-      "texte": "Vérifier que la fiche est dehors. Hélice du commerce équilibrée, jamais imprimée, écrou serré à la clé, métal contre hélice. Devant l'écrou : porte-cône, puis son propre écrou freiné, puis le cône avec 4 vis M3 × 16. Faire tourner à la main : s'il y a du faux-rond, corriger au ruban à l'intérieur. Filetage trop court ou cône qui vibre : voler sans cône. À partir d'ici, ne plus passer devant ni à côté du disque de l'hélice."
+      "texte": "Fiche dehors. Aléser l'hélice à 8 mm, bien d'équerre, puis l'équilibrer. Rondelle et écrou du moteur serrés à la clé, métal contre hélice. Devant : porte-cône, puis l'écrou mince, puis le cône avec 4 vis M3 × 16. Tourner à la main : faux-rond, corriger au ruban à l'intérieur. Filetage trop court ou cône qui vibre : voler sans cône. Ne plus passer devant ni à côté du disque de l'hélice."
     },
     {
       "titre": "Armer en dernier, depuis l'arrière",
@@ -211,7 +211,7 @@
     "Fer à souder 60 W et panne pour inserts",
     "Équerre et règle de 1 m",
     "Balance de cuisine",
-    "Foret 1,5 mm",
+    "Foret 1,5 mm, et alésoir d'hélice à 8 mm",
     "Raclette feutre",
     "Voltmètre",
     "Tournevis dynamométrique 0,5 N·m ou petite clé courte",
@@ -221,8 +221,8 @@
   ],
   "achats": [
     {
-      "nom": "Moteur, référence HobbyKing",
-      "note": "PROPDRIVE V2 4258 500KV Reversed Shaft, 40,34 € HT, 1 seul en stock le 22/12/2026. https://hobbyking.com/propdrive-v2-4258-500kv-reversed-shaft-brushless-outrunner-motor.html"
+      "nom": "Moteur, référence Flash RC",
+      "note": "Dualsky ECO 4120C V2 500KV, 75,43 €, 5 en stock le 27/12/2026 : https://www.flashrc.com/fr/outrunner/25094-moteur-dualsky-eco-4120c-v2-280g-500kv-1440w-6941047116740.html. Autre moteur possible : environ 500 KV, 6S, 60 A et 300 g au plus, 4 vis M3 sur 25 à 31 mm, avec une cale à son épaisseur"
     },
     {
       "nom": "Variateur, référence HobbyKing",
@@ -273,7 +273,7 @@
     },
     {
       "nom": "Hélice du moteur retenu",
-      "note": "APC Thin Electric 14x7, 7,74 € chez Flash RC : https://www.flashrc.com/fr/apc-thin-electric/1442-helice-apc-thin-electric-14x7-686661140059.html. Garder ce diamètre : une 16 pouces surchargerait ce moteur"
+      "note": "APC Thin Electric 14x7, 7,74 € chez Flash RC : https://www.flashrc.com/fr/apc-thin-electric/1442-helice-apc-thin-electric-14x7-686661140059.html. Garder ce diamètre : en 6S, le constructeur annonce 53 A et 4,7 kg de poussée. Son trou se perce à 8 mm pour ce moteur"
     },
     {
       "nom": "Filament Bambu Lab PLA Aero blanc",
@@ -299,8 +299,8 @@
     },
     {
       "nom": "Jonc carbone 4 mm, 1 m",
-      "note": "12 pions de 22 mm et 2 pions de 26 mm pour les saumons",
-      "quantite": 1
+      "note": "Broches de stabilisateur, axes et tringles de gouvernes, 12 pions de 22 mm et 2 de 26 mm. Reporter les longueurs de la liste avant de couper",
+      "quantite": 3
     },
     {
       "nom": "Charnières à axe MP JET 4,5 × 70 mm",
@@ -330,6 +330,11 @@
       "quantite": 4
     },
     {
+      "nom": "Entretoises alu M4, 8 × 12 mm, lisses",
+      "note": "Entre le support moteur et l'anneau, dans le nez",
+      "quantite": 4
+    },
+    {
       "nom": "Vis M4 × 45, rondelles et écrou freiné",
       "note": "Axes de roue",
       "quantite": 2
@@ -350,8 +355,8 @@
       "quantite": 4
     },
     {
-      "nom": "Écrou freiné au filetage du porte-hélice",
-      "note": "Bloque le porte-cône devant l'écrou d'hélice. Filetage à mesurer sur le moteur reçu",
+      "nom": "Écrou bas M8 au pas du moteur",
+      "note": "Bloque le porte-cône devant l'écrou d'hélice. Le moteur est livré avec un écrou et un second écrou mince : mesurer le pas, n'acheter que s'il manque",
       "quantite": 1
     },
     {
@@ -360,8 +365,8 @@
       "quantite": 2
     },
     {
-      "nom": "Vis M3 × 10",
-      "note": "4 pour le moteur. Vérifier la longueur utile sur sa notice. Avec rondelles larges M3 et frein filet moyen",
+      "nom": "Vis M3 × 30, classe 8.8 ou 12.9",
+      "note": "Moteur Dualsky avec sa cale de 15 mm : environ 5 mm dans le métal. Avec rondelles larges M3 et frein filet moyen. PROPDRIVE sans cale : M3 × 16. Longueur à contrôler à la main",
       "quantite": 4
     },
     {
@@ -372,6 +377,11 @@
     {
       "nom": "Goupilles bêta de rechange",
       "note": "En prendre 4 : 2 en vol, 2 dans la caisse. Fil de 3 mm, pour axe de 10 à 14 mm. Chez vis-express en acier zingué, 0,60 € pièce, à huiler contre la rouille : https://www.vis-express.fr/524-goupille-beta",
+      "quantite": 2
+    },
+    {
+      "nom": "Vis à œil M5 × 40, DIN 444 forme B",
+      "note": "Verrou de la verrière. Œil de 12 mm, trou de 5 mm",
       "quantite": 2
     },
     {
