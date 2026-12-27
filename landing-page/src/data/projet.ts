@@ -9,6 +9,7 @@ const surGithub = (type: 'tree' | 'blob', chemin: string) => `${depot}/${type}/H
 export const github = {
   depot,
   modeles3mf: surGithub('tree', fichiers.modeles3mf),
+  calibration: surGithub('tree', fichiers.calibration),
   noticeImpression: surGithub('blob', fichiers.noticeImpression),
 } as const
 

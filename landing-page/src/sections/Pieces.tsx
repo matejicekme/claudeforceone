@@ -144,6 +144,9 @@ export function Pieces() {
           <LienExterne className="bouton plein" href={github.modeles3mf}>
             {t('Fichiers 3MF sur GitHub')}
           </LienExterne>
+          <LienExterne className="bouton discret" href={github.calibration}>
+            {t('Kit de calibration PLA Aero')}
+          </LienExterne>
           <LienExterne className="bouton discret" href={github.noticeImpression}>
             {t('Notice d’impression (PDF)')}
           </LienExterne>
