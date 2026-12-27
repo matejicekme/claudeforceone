@@ -15,7 +15,7 @@ export const fabrication: readonly EtapeFabrication[] = [
   {
     titre: 'Imprimer',
     texte:
-      'PLA Aero à 245 °C et débit 0,6 pour les ailes et le fuselage, sur une seule paroi. PETG pour ce qui est chargé ou proche du moteur, TPU souple pour les pneus. Aucune section ne dépasse 310 mm.',
+      'PLA Aero à 245 °C et débit 0,6 pour les ailes et le fuselage, sur une seule paroi. PETG pour ce qui est chargé ou proche du moteur, TPU souple pour les pneus. Aucune section ne dépasse 310 mm. De fines cloisons internes portent les logements, donc aucun support en PLA Aero.',
   },
   {
     titre: 'Coller le fuselage',
