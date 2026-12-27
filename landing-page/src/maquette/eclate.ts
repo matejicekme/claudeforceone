@@ -13,6 +13,7 @@ const ECARTS: Readonly<Record<string, Triplet>> = {
   spacer_3: [0, -165, 0],
   spacer_4: [0, -165, 0],
   firewall: [0, -200, 0],
+  motor_shim: [0, -210, 0],
   motor: [0, -240, 0],
   cowl: [0, -380, 0],
   prop: [0, -395, 0],

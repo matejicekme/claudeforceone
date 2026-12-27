@@ -1,6 +1,7 @@
 /** Chemins depuis la racine du dépôt. Le test vérifie qu'ils existent. */
 export const fichiers = {
   modeles3mf: '3MF',
+  calibration: '3MF/0_Calibration_PLA_Aero',
   noticeImpression: '3MF/LIRE_EN_PREMIER_Notice_impression.pdf',
   manuel: 'instructions/Claude_Force_ONE_manuel_de_montage.html',
 } as const

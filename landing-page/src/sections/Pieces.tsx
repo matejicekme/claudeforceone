@@ -137,12 +137,15 @@ export function Pieces() {
         </h3>
         <p className="chapeau">
           {t(
-            'Relevé dans le modèle 3D le 23 décembre 2026. Les masses sont calculées, par pièce, une fois le PLA Aero expansé.',
+            'Relevé dans le modèle 3D le 27 décembre 2026. Les masses sont calculées, par pièce, une fois le PLA Aero expansé.',
           )}
         </p>
         <div className="actions">
           <LienExterne className="bouton plein" href={github.modeles3mf}>
             {t('Fichiers 3MF sur GitHub')}
+          </LienExterne>
+          <LienExterne className="bouton discret" href={github.calibration}>
+            {t('Kit de calibration PLA Aero')}
           </LienExterne>
           <LienExterne className="bouton discret" href={github.noticeImpression}>
             {t('Notice d’impression (PDF)')}
