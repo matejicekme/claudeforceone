@@ -43,6 +43,17 @@ La version en un seul fichier (`build:autonome`) n'existe qu'en français.
 
 Chaque mise à jour de l'avion, de la documentation ou du site ajoute son entrée datée en tête de `src/data/versions.ts`, dans la même pull request.
 `aReimprimer` signale les pièces déjà publiées qui ont changé.
+Une seule entrée par jour, à la date de Paris : si le jour existe déjà, compléter sa liste `changements`.
+Chaque titre et chaque texte est aussi une clé à traduire dans `src/langue/en.json`.
+
+## Prix et stocks
+
+1. Modifier les notes `buy` dans `source/notice_build_it.json`, puis `npm run notice`. Ne pas éditer `notice.json` à la main.
+2. Reporter les mêmes notes dans le bloc `donnees` du manuel (`../instructions/`), et la date des prix dans son texte et dans `src/langue/manuel-en.json`.
+3. Changer `datePrix` dans `src/data/achats.ts`.
+4. Traduire les textes modifiés dans `src/langue/en.json`, et ajouter une note de version.
+
+Avant de réimporter la notice ou le manuel depuis le modèle 3D, comparer les prix : garder ceux du site s'ils sont plus récents.
 
 ## À savoir
 
