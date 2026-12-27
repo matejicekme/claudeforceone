@@ -545,6 +545,34 @@ h1 img {
 }
 
 /* Pied de page */
+.versions > .contenu > ol {
+  margin-block: 36px 24px;
+}
+.versions > .contenu > ol > li {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 18px clamp(24px, 4vw, 52px);
+  padding-block: 24px 32px;
+  border-top: 3px solid var(--or);
+}
+.versions h3 {
+  font: 400 23px/1.2 var(--titre);
+}
+.versions ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px clamp(24px, 4vw, 52px);
+}
+.versions h4 {
+  margin: 0 0 4px;
+}
+.a-reimprimer {
+  margin-top: 22px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: var(--fond-2);
+}
+
 .pied {
   background: var(--nuit);
   color: #fff;
@@ -624,6 +652,10 @@ h1 img {
   }
   .fabrication ol {
     gap: 24px;
+  }
+  .versions > .contenu > ol > li,
+  .versions ul {
+    grid-template-columns: minmax(0, 1fr);
   }
   .stickers {
     gap: 30px 16px;

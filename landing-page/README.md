@@ -39,6 +39,11 @@ Un texte modifié en français doit l'être aussi comme clé dans `en.json` : `n
 Le manuel anglais est tiré du manuel français à la publication, avec le même dictionnaire et `src/langue/manuel-en.json` pour l'habillage de la page.
 La version en un seul fichier (`build:autonome`) n'existe qu'en français.
 
+## Notes de version
+
+Chaque mise à jour de l'avion, de la documentation ou du site ajoute son entrée datée en tête de `src/data/versions.ts`, dans la même pull request.
+`aReimprimer` signale les pièces déjà publiées qui ont changé.
+
 ## À savoir
 
 Un nouvel achat dans la source doit être rangé dans une boutique (`src/data/achats.ts`) : le test échoue sinon.
