@@ -7,6 +7,7 @@ import { vues } from '../src/atelier/vues.ts'
 import { phases, titresSecurite } from '../src/data/notice.ts'
 import { fichiers, pages } from '../src/data/fichiers.ts'
 import { github, projet } from '../src/data/projet.ts'
+import { versions } from '../src/data/versions.ts'
 import { ecartDe } from '../src/maquette/eclate.ts'
 import { decouperLiens, phrases } from '../src/lib/texte.ts'
 
@@ -128,6 +129,23 @@ describe('achats', () => {
       const attendue = name === 'Goupilles bêta de rechange' ? '4 en tout' : String(count)
       expect(texte(ligne?.querySelector('.quantite')), name).toContain(attendue)
     }
+  })
+})
+
+describe('notes de version', () => {
+  it('sont datées, de la plus récente à la plus ancienne, une seule fois par jour', () => {
+    const dates = versions.map(({ date }) => date)
+    for (const date of dates) expect(new Date(date).toISOString().slice(0, 10)).toBe(date)
+    expect(dates).toEqual([...new Set(dates)].sort().reverse())
+  })
+
+  it('affichent chaque changement sous sa date', () => {
+    const jours = [...page.querySelectorAll('#versions time')]
+    expect(jours.map((jour) => jour.getAttribute('datetime'))).toEqual(versions.map(({ date }) => date))
+    versions.forEach(({ changements }, rang) => {
+      const titres = [...(jours[rang].closest('li')?.querySelectorAll('h4') ?? [])].map(texte)
+      expect(titres).toEqual(changements.map(({ titre }) => titre))
+    })
   })
 })
 

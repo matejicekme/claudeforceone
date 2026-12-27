@@ -9,6 +9,7 @@ import { Fabrication } from './sections/Fabrication.tsx'
 import { Notice } from './sections/Notice.tsx'
 import { PiedDePage } from './sections/PiedDePage.tsx'
 import { Pieces } from './sections/Pieces.tsx'
+import { Versions } from './sections/Versions.tsx'
 
 export function App() {
   // Le contenu arrive après le chargement : le navigateur ne peut pas suivre l'ancre tout seul.
@@ -33,6 +34,7 @@ export function App() {
         <Pieces />
         <Notice />
         <Decoration />
+        <Versions />
       </main>
       <PiedDePage />
     </>
