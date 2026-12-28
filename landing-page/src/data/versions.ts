@@ -14,6 +14,37 @@ export interface Version {
 /** De la plus récente à la plus ancienne. Chaque mise à jour du site, du modèle ou de la documentation ajoute ici son entrée. */
 export const versions: readonly Version[] = [
   {
+    date: '2026-12-28',
+    changements: [
+      {
+        titre: 'Des ailes qui s’emboîtent',
+        texte:
+          'Les panneaux se collaient bout à bout. Un tenon de 8 mm entre maintenant dans le panneau suivant, avec une broche en carbone à l’avant de chaque joint, saumon compris. De petits ergots clipsent les panneaux pendant le collage. Contrôlé au tranchage, pas encore imprimé. Masse calculée : 3,88 kg, centrage inchangé à 28,5 %.',
+      },
+      {
+        titre: 'Saumons refaits',
+        texte:
+          'Un premier saumon a raté : ses cloisons internes laissaient des gouttes que la buse heurtait, et la peau s’ouvrait. La nouvelle version n’a plus de cloisons.',
+      },
+      {
+        titre: 'Trois essais courts',
+        texte:
+          'À imprimer avant les grandes pièces : un morceau de saumon, puis un tenon et sa poche à assembler à blanc. Ils sont dans le dossier de calibration.',
+      },
+      {
+        titre: 'Fuselage mieux soutenu à l’impression',
+        texte:
+          'Les cloisons des tronçons 10, 11 et 12 sont corrigées. Il y a 21 languettes à couper avant collage, au lieu de 15.',
+      },
+      {
+        titre: 'Préréglage d’impression à réimporter',
+        texte:
+          'La buse heurtait légèrement une pièce d’essai pendant les déplacements rapides, sans abîmer la peau. En PLA Aero, ils passent de 1000 à 300 mm/s, avec une accélération réduite de moitié. Ces valeurs ne sont pas encore testées. Les fichiers 3MF ne changent pas.',
+      },
+    ],
+    aReimprimer: 'Les onze fichiers 01 à 08, 10, 11 et 12. Une même aile ne doit pas mélanger deux versions.',
+  },
+  {
     date: '2026-12-27',
     changements: [
       {

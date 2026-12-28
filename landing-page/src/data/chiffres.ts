@@ -7,7 +7,7 @@ export interface Chiffre {
 
 export const chiffres: readonly Chiffre[] = [
   { valeur: '1600', unite: 'mm', libelle: 'Envergure', note: 'Ailes démontables.' },
-  { valeur: '3,85', unite: 'kg', libelle: 'Masse prête à voler' },
+  { valeur: '3,88', unite: 'kg', libelle: 'Masse prête à voler' },
   { valeur: '49,6', unite: 'dm²', libelle: 'Surface alaire', note: 'Soit environ 78 g/dm².' },
   { valeur: '10', libelle: 'Finesse maximale', note: 'Environ.' },
   { valeur: '28,5', unite: '%', libelle: 'Centrage', note: 'De la corde moyenne.' },
@@ -15,9 +15,9 @@ export const chiffres: readonly Chiffre[] = [
 ]
 
 export const poussee = {
-  poids: { grammes: 3850, affichage: '3850 g' },
+  poids: { grammes: 3880, affichage: '3880 g' },
   poussee: { grammes: 4714, affichage: '4714 g' },
-  note: 'Poussée annoncée par le fabricant, en 6S avec une hélice 14x7. Soit environ 1,22 fois le poids.',
+  note: 'Poussée annoncée par le fabricant, en 6S avec une hélice 14x7. Soit environ 1,21 fois le poids.',
 }
 
 export interface Repere {

@@ -83,7 +83,7 @@
   },
   {
    "name": "Jonc carbone 4 mm, 1 m",
-   "note": "Broches de stabilisateur, axes et tringles de gouvernes, 12 pions de 22 mm et 2 de 26 mm. Reporter les longueurs de la liste avant de couper",
+   "note": "Broches de stabilisateur, axes et tringles de gouvernes, 12 pions de 22 mm, 2 de 26 mm, 4 broches d'aile de 60 mm et 2 de 30 mm. Reporter les longueurs de la liste avant de couper",
    "count": 3
   },
   {
@@ -256,7 +256,7 @@
   },
   {
    "title": "Régler le PLA Aero et le trancheur",
-   "note": "245 °C et débit 0,6 : la paroi pèse environ 0,73 g/cm³. Ailes, gouvernes et fuselage : 1 paroi, 0 couche pleine dessus et dessous, remplissage gyroïde. Aucun support en PLA Aero : des voiles internes portent les logements. Refuser toute réparation du maillage. Peser le premier panneau d'aile intérieur : environ 105 g attendus."
+   "note": "245 °C et débit 0,6 : la paroi pèse environ 0,73 g/cm³. Ailes, gouvernes et fuselage : 1 paroi, 0 couche pleine dessus et dessous, remplissage gyroïde. Préréglages à jour dans le dossier 3MF : déplacements à 300 mm/s, sans traverser les parois. Aucun support en PLA Aero : des voiles internes portent les logements. Refuser toute réparation du maillage. Peser le premier panneau d'aile intérieur : environ 107 g attendus, sans la bordure."
   },
   {
    "title": "Imprimer les pneus en TPU 95A",
@@ -286,7 +286,7 @@
  "steps": [
   {
    "title": "Couper les tubes et joncs carbone",
-   "note": "Disque diamant ou scie fine, masque FFP2 et aspiration : la poussière de carbone est nocive. Couper aux longueurs de la liste, plus 12 pions de 22 mm dans du jonc de 4 mm. Dégraisser et poncer au grain 120 les zones collées.",
+   "note": "Disque diamant ou scie fine, masque FFP2 et aspiration : la poussière de carbone est nocive. Couper aux longueurs de la liste, plus, dans du jonc de 4 mm, 12 pions de 22 mm, 4 broches d'aile de 60 mm et 2 de 30 mm. Dégraisser et poncer au grain 120 les zones collées.",
    "show": [
     "main_tube",
     "rear_tube_r",
@@ -366,7 +366,7 @@
   },
   {
    "title": "Coller le couple et la cale de train",
-   "note": "Il porte les chocs du train jusqu'aux vis des ailes. Couper d'abord les 3 languettes d'impression de la fenêtre, sous le fuselage. 4 écrous nylon M2,5 dans leurs logements, une goutte de cyano sur les pans. Enfiler le couple par l'avant du tronçon, époxy sur le fond et les flancs. Puis la cale par-dessous, époxy vers le couple. Aligner avec les 4 vis nylon et le tube d'aile de 20 mm le temps de la prise, puis les retirer.",
+   "note": "Il porte les chocs du train jusqu'aux vis des ailes. Couper d'abord les 7 languettes d'impression de la fenêtre, sous le fuselage. 4 écrous nylon M2,5 dans leurs logements, une goutte de cyano sur les pans. Enfiler le couple par l'avant du tronçon, époxy sur le fond et les flancs. Puis la cale par-dessous, époxy vers le couple. Aligner avec les 4 vis nylon et le tube d'aile de 20 mm le temps de la prise, puis les retirer.",
    "moves": [
     {
      "add": "gear_plate",
@@ -447,7 +447,7 @@
   },
   {
    "title": "Assembler les tronçons du fuselage",
-   "note": "4 pions carbone par joint, époxy 30 min. Coller un joint à la fois, sur une table plane, et contrôler l'alignement à la règle avant la prise. Rentrer d'abord les rallonges des servos de queue.",
+   "note": "4 pions carbone par joint, époxy 30 min. Coller un joint à la fois, sur une table plane, et contrôler l'alignement à la règle avant la prise. Couper d'abord la languette d'impression de chaque fenêtre de servo, à l'arrière. Rentrer les rallonges des servos de queue.",
    "moves": [
     {
      "add": "fuse_1",
@@ -763,7 +763,7 @@
   },
   {
    "title": "Coller l'aile gauche sur son tube",
-   "note": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Puis époxy entre panneaux, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller. Finir par le saumon et son pion de 4 mm. Passer la rallonge de servo.",
+   "note": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Essai à blanc : chaque panneau entre de 8 mm dans le suivant par son tenon, avec une broche de 60 mm à l'avant, un trait au milieu, 30 mm de chaque côté. Pousser jusqu'au petit déclic des ergots. S'il faut forcer, poncer les ergots, pas la peau. Puis époxy sur les tenons, les broches et les tranches, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller, et essuyer l'époxy dans son passage. Finir par le saumon, avec son pion et sa broche de 30 mm enfoncée de 5 mm dans le saumon. Passer la rallonge de servo.",
    "moves": [
     {
      "add": "rear_tube_r",
@@ -834,7 +834,7 @@
   },
   {
    "title": "Coller l'aile droite sur son tube",
-   "note": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Puis époxy entre panneaux, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller. Finir par le saumon et son pion de 4 mm. Passer la rallonge de servo.",
+   "note": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Essai à blanc : chaque panneau entre de 8 mm dans le suivant par son tenon, avec une broche de 60 mm à l'avant, un trait au milieu, 30 mm de chaque côté. Pousser jusqu'au petit déclic des ergots. S'il faut forcer, poncer les ergots, pas la peau. Puis époxy sur les tenons, les broches et les tranches, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller, et essuyer l'époxy dans son passage. Finir par le saumon, avec son pion et sa broche de 30 mm enfoncée de 5 mm dans le saumon. Passer la rallonge de servo.",
    "moves": [
     {
      "add": "rear_tube_l",
