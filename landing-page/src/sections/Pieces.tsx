@@ -137,7 +137,7 @@ export function Pieces() {
         </h3>
         <p className="chapeau">
           {t(
-            'Relevé dans le modèle 3D le 27 décembre 2026. Les masses sont calculées, par pièce, une fois le PLA Aero expansé.',
+            'Relevé dans le modèle 3D le 28 décembre 2026. Les masses sont calculées, par pièce, une fois le PLA Aero expansé.',
           )}
         </p>
         <div className="actions">

@@ -1,4 +1,4 @@
-/** Relevé dans le modèle 3D le 27/12/2026. Masses calculées, en grammes par pièce. */
+/** Relevé dans le modèle 3D le 28/12/2026. Masses calculées, en grammes par pièce. */
 export interface PieceImprimee {
   nom: string
   nombre: number
@@ -19,15 +19,15 @@ export const lots: readonly LotImpression[] = [
     total: 'environ 1,3 kg',
     pieces: [
       { nom: 'Fuselage avant', nombre: 1, masse: 69.2, parois: 1, remplissage: 10 },
-      { nom: 'Fuselage central', nombre: 1, masse: 122, parois: 1, remplissage: 10 },
-      { nom: 'Fuselage arrière', nombre: 1, masse: 93.9, parois: 1, remplissage: 10 },
-      { nom: 'Fuselage de queue', nombre: 1, masse: 53.6, parois: 1, remplissage: 6 },
+      { nom: 'Fuselage central', nombre: 1, masse: 122.7, parois: 1, remplissage: 10 },
+      { nom: 'Fuselage arrière', nombre: 1, masse: 94.3, parois: 1, remplissage: 10 },
+      { nom: 'Fuselage de queue', nombre: 1, masse: 53.7, parois: 1, remplissage: 6 },
       { nom: 'Capot moteur', nombre: 1, masse: 41.9, parois: 2, remplissage: 15 },
       { nom: 'Verrière', nombre: 1, masse: 46.7, parois: 1, remplissage: 6 },
-      { nom: 'Aile intérieure', nombre: 2, masse: 104.9, parois: 1, remplissage: 3 },
-      { nom: 'Aile médiane', nombre: 2, masse: 85.1, parois: 1, remplissage: 3 },
-      { nom: 'Aile extérieure', nombre: 2, masse: 56.8, parois: 1, remplissage: 3 },
-      { nom: 'Saumon', nombre: 2, masse: 10.8, parois: 1, remplissage: 3 },
+      { nom: 'Aile intérieure', nombre: 2, masse: 107.2, parois: 1, remplissage: 3 },
+      { nom: 'Aile médiane', nombre: 2, masse: 88.4, parois: 1, remplissage: 3 },
+      { nom: 'Aile extérieure', nombre: 2, masse: 58.4, parois: 1, remplissage: 3 },
+      { nom: 'Saumon', nombre: 2, masse: 14, parois: 1, remplissage: 8 },
       { nom: 'Aileron intérieur', nombre: 2, masse: 32.9, parois: 1, remplissage: 3 },
       { nom: 'Aileron médian', nombre: 2, masse: 28.1, parois: 1, remplissage: 3 },
       { nom: 'Aileron extérieur', nombre: 2, masse: 19.3, parois: 1, remplissage: 3 },
@@ -82,7 +82,7 @@ export interface Coupe {
   longueur: number
 }
 
-/** Longueurs relevées dans le modèle 3D le 27/12/2026, en millimètres. */
+/** Longueurs relevées dans le modèle 3D le 28/12/2026, en millimètres. */
 export const coupes: readonly Coupe[] = [
   { section: 'Tube 20 × 17', usage: 'Clé d’aile', nombre: 1, longueur: 1000 },
   { section: 'Tube 10 × 8', usage: 'Tube arrière d’aile', nombre: 2, longueur: 700 },
@@ -95,4 +95,6 @@ export const coupes: readonly Coupe[] = [
   { section: 'Jonc 4', usage: 'Tringle de direction, sans les embouts', nombre: 1, longueur: 327 },
   { section: 'Jonc 4', usage: 'Pions de fuselage', nombre: 12, longueur: 22 },
   { section: 'Jonc 4', usage: 'Pions des saumons', nombre: 2, longueur: 26 },
+  { section: 'Jonc 4', usage: 'Broches entre panneaux d’aile', nombre: 4, longueur: 60 },
+  { section: 'Jonc 4', usage: 'Broches des saumons', nombre: 2, longueur: 30 },
 ]
