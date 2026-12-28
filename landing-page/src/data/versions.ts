@@ -17,9 +17,9 @@ export const versions: readonly Version[] = [
     date: '2026-12-28',
     changements: [
       {
-        titre: 'Saumons d’aile : ne pas les imprimer pour l’instant',
+        titre: 'Sept pièces à ne pas imprimer pour l’instant',
         texte:
-          'Les fichiers 07 et 08 actuels ratent à l’impression : leurs cloisons internes font déposer des gouttes que la buse heurte, et la peau s’ouvre. Une version corrigée est en cours d’essai.',
+          'Les saumons 07 et 08 actuels ratent à l’impression : leurs cloisons internes font déposer des gouttes que la buse heurte, et la peau s’ouvre. Une version corrigée est en cours d’essai. Les ailes médianes 03 et 04 et les fuselages 10, 11 et 12 attendent aussi : leurs cloisons sont en cours de contrôle.',
       },
       {
         titre: 'Premiers essais réels du PLA Aero',
