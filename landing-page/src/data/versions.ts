@@ -19,7 +19,7 @@ export const versions: readonly Version[] = [
       {
         titre: 'Des ailes qui s’emboîtent',
         texte:
-          'Les panneaux se collaient bout à bout. Un tenon de 8 mm entre maintenant dans le panneau suivant, avec une broche en carbone à l’avant de chaque joint, saumon compris. Contrôlé au tranchage, pas encore imprimé. Masse calculée : 3,88 kg, centrage inchangé à 28,5 %.',
+          'Les panneaux se collaient bout à bout. Un tenon de 8 mm entre maintenant dans le panneau suivant, avec une broche en carbone à l’avant de chaque joint, saumon compris. De petits ergots clipsent les panneaux pendant le collage. Contrôlé au tranchage, pas encore imprimé. Masse calculée : 3,88 kg, centrage inchangé à 28,5 %.',
       },
       {
         titre: 'Saumons refaits',

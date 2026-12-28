@@ -763,7 +763,7 @@
   },
   {
    "title": "Coller l'aile gauche sur son tube",
-   "note": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Essai à blanc : chaque panneau entre de 8 mm dans le suivant par son tenon, avec une broche de 60 mm à l'avant, un trait au milieu, 30 mm de chaque côté. Poncer si ça force. Puis époxy sur les tenons, les broches et les tranches, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller, et essuyer l'époxy dans son passage. Finir par le saumon, avec son pion et sa broche de 30 mm enfoncée de 5 mm dans le saumon. Passer la rallonge de servo.",
+   "note": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Essai à blanc : chaque panneau entre de 8 mm dans le suivant par son tenon, avec une broche de 60 mm à l'avant, un trait au milieu, 30 mm de chaque côté. Pousser jusqu'au petit déclic des ergots. S'il faut forcer, poncer les ergots, pas la peau. Puis époxy sur les tenons, les broches et les tranches, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller, et essuyer l'époxy dans son passage. Finir par le saumon, avec son pion et sa broche de 30 mm enfoncée de 5 mm dans le saumon. Passer la rallonge de servo.",
    "moves": [
     {
      "add": "rear_tube_r",
@@ -834,7 +834,7 @@
   },
   {
    "title": "Coller l'aile droite sur son tube",
-   "note": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Essai à blanc : chaque panneau entre de 8 mm dans le suivant par son tenon, avec une broche de 60 mm à l'avant, un trait au milieu, 30 mm de chaque côté. Poncer si ça force. Puis époxy sur les tenons, les broches et les tranches, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller, et essuyer l'époxy dans son passage. Finir par le saumon, avec son pion et sa broche de 30 mm enfoncée de 5 mm dans le saumon. Passer la rallonge de servo.",
+   "note": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Essai à blanc : chaque panneau entre de 8 mm dans le suivant par son tenon, avec une broche de 60 mm à l'avant, un trait au milieu, 30 mm de chaque côté. Pousser jusqu'au petit déclic des ergots. S'il faut forcer, poncer les ergots, pas la peau. Puis époxy sur les tenons, les broches et les tranches, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller, et essuyer l'époxy dans son passage. Finir par le saumon, avec son pion et sa broche de 30 mm enfoncée de 5 mm dans le saumon. Passer la rallonge de servo.",
    "moves": [
     {
      "add": "rear_tube_l",
