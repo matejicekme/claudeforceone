@@ -256,7 +256,7 @@
   },
   {
    "title": "Régler le PLA Aero et le trancheur",
-   "note": "245 °C et débit 0,6 : la paroi pèse environ 0,73 g/cm³. Ailes, gouvernes et fuselage : 1 paroi, 0 couche pleine dessus et dessous, remplissage gyroïde. Préréglages à jour dans le dossier 3MF : déplacements à 300 mm/s, sans traverser les parois. Aucun support en PLA Aero : des voiles internes portent les logements. Refuser toute réparation du maillage. Peser le premier panneau d'aile intérieur : environ 107 g attendus, sans la bordure."
+   "note": "245 °C et débit 0,6 : la paroi pèse environ 0,73 g/cm³. Ailes, gouvernes et fuselage : 1 paroi, 0 couche pleine dessus et dessous, remplissage gyroïde. Préréglages à jour dans le dossier 3MF : déplacements à 300 mm/s, sans traverser les parois. Aucun support en PLA Aero : des voiles internes portent les logements. Refuser toute réparation du maillage. Peser le premier panneau d'aile intérieur : environ 110 g attendus, sans la bordure."
   },
   {
    "title": "Imprimer les pneus en TPU 95A",
@@ -763,7 +763,7 @@
   },
   {
    "title": "Coller l'aile gauche sur son tube",
-   "note": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Essai à blanc : chaque panneau entre de 8 mm dans le suivant par son tenon, avec une broche de 60 mm à l'avant, un trait au milieu, 30 mm de chaque côté. Pousser jusqu'au petit déclic des ergots. S'il faut forcer, poncer les ergots, pas la peau. Puis époxy sur les tenons, les broches et les tranches, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller, et essuyer l'époxy dans son passage. Finir par le saumon, qui se clipse de la même façon sur son tenon, sans broche. Passer la rallonge de servo.",
+   "note": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Essai à blanc : la nervure entre de 6 mm dans l'aile intérieure, et chaque panneau entre de 8 mm dans le suivant par son tenon, avec une broche de 60 mm à l'avant, un trait au milieu, 30 mm de chaque côté. Pousser jusqu'au petit déclic des ergots. S'il faut forcer, poncer les ergots, pas la peau. Puis poncer la nervure au grain 120, et époxy sur sa couronne, les tenons, les broches et les tranches, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller, et essuyer l'époxy dans son passage. Finir par le saumon, qui se clipse de la même façon sur son tenon, sans broche. Passer la rallonge de servo.",
    "moves": [
     {
      "add": "rear_tube_r",
@@ -799,7 +799,7 @@
   },
   {
    "title": "Assembler l'aileron gauche",
-   "note": "Les 3 tronçons sur le jonc de 4 mm, à plat, sans vrillage. Couper les 2 languettes d'impression de la fente, puis y coller le guignol. 6 charnières, 2 par tronçon. Couper les tiges : 17 mm depuis l'axe côté gouverne, et côté fixe à la profondeur mesurée du trou.",
+   "note": "Les 3 tronçons s'emboîtent de 8 mm et se clipsent, avec le jonc de 4 mm au milieu. Essai à blanc, puis époxy sur les tenons et les tranches, à plat, sans vrillage. Couper les 2 languettes d'impression de la fente, puis y coller le guignol. 6 charnières, 2 par tronçon. Couper les tiges : 17 mm depuis l'axe côté gouverne, et côté fixe à la profondeur mesurée du trou.",
    "moves": [
     {
      "add": "aileron_rod_r",
@@ -834,7 +834,7 @@
   },
   {
    "title": "Coller l'aile droite sur son tube",
-   "note": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Essai à blanc : chaque panneau entre de 8 mm dans le suivant par son tenon, avec une broche de 60 mm à l'avant, un trait au milieu, 30 mm de chaque côté. Pousser jusqu'au petit déclic des ergots. S'il faut forcer, poncer les ergots, pas la peau. Puis époxy sur les tenons, les broches et les tranches, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller, et essuyer l'époxy dans son passage. Finir par le saumon, qui se clipse de la même façon sur son tenon, sans broche. Passer la rallonge de servo.",
+   "note": "D'abord 2 écrous M4 dans la nervure, avec une goutte de cyano. Essai à blanc : la nervure entre de 6 mm dans l'aile intérieure, et chaque panneau entre de 8 mm dans le suivant par son tenon, avec une broche de 60 mm à l'avant, un trait au milieu, 30 mm de chaque côté. Pousser jusqu'au petit déclic des ergots. S'il faut forcer, poncer les ergots, pas la peau. Puis poncer la nervure au grain 120, et époxy sur sa couronne, les tenons, les broches et les tranches, le tube de 10 mm collé et dépassant de 10 mm vers le fuselage. Enfiler le tube de 20 mm à sec pour aligner, sans le coller, et essuyer l'époxy dans son passage. Finir par le saumon, qui se clipse de la même façon sur son tenon, sans broche. Passer la rallonge de servo.",
    "moves": [
     {
      "add": "rear_tube_l",
@@ -870,7 +870,7 @@
   },
   {
    "title": "Assembler l'aileron droit",
-   "note": "Les 3 tronçons sur le jonc de 4 mm, à plat, sans vrillage. Couper les 2 languettes d'impression de la fente, puis y coller le guignol. 6 charnières, 2 par tronçon. Couper les tiges : 17 mm depuis l'axe côté gouverne, et côté fixe à la profondeur mesurée du trou.",
+   "note": "Les 3 tronçons s'emboîtent de 8 mm et se clipsent, avec le jonc de 4 mm au milieu. Essai à blanc, puis époxy sur les tenons et les tranches, à plat, sans vrillage. Couper les 2 languettes d'impression de la fente, puis y coller le guignol. 6 charnières, 2 par tronçon. Couper les tiges : 17 mm depuis l'axe côté gouverne, et côté fixe à la profondeur mesurée du trou.",
    "moves": [
     {
      "add": "aileron_rod_l",
