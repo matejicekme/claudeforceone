@@ -666,6 +666,8 @@
   "Ce qui a changé sur l’avion, sa documentation et ce site. Tout reste calculé : rien n’a encore volé.": "What changed on the airplane, its documentation and this site. Everything is still calculated: nothing has flown yet.",
   "À réimprimer si c’est déjà fait :": "Reprint if already printed:",
   "Historique détaillé sur GitHub": "Detailed history on GitHub",
+  "Saumons d’aile : ne pas les imprimer pour l’instant": "Wing tips: do not print them for now",
+  "Les fichiers 07 et 08 actuels ratent à l’impression : leurs cloisons internes font déposer des gouttes que la buse heurte, et la peau s’ouvre. Une version corrigée est en cours d’essai.": "The current files 07 and 08 fail when printed: their internal webs leave blobs that the nozzle hits, and the skin opens up. A corrected version is being tested.",
   "Premiers essais réels du PLA Aero": "First real PLA Aero tests",
   "La tranche de profondeur s’est imprimée sans support : l’encoche et le logement de charnière se ferment proprement. Deux tranches pesées sortent 6 % sous le calcul, à 13,22 g et 3,71 g. Le débit de 0,6 est gardé. Ce sont des échantillons, l’avion lui-même n’est pas encore imprimé.": "The elevator slice printed without supports: the hinge notch and hinge recess close cleanly. Two weighed slices came out 6% below the calculation, at 13.22 g and 3.71 g. The 0.6 flow stays. These are samples, the airplane itself has not been printed yet.",
   "Guide de calibration complété": "Calibration guide completed",

@@ -17,6 +17,11 @@ export const versions: readonly Version[] = [
     date: '2026-12-28',
     changements: [
       {
+        titre: 'Saumons d’aile : ne pas les imprimer pour l’instant',
+        texte:
+          'Les fichiers 07 et 08 actuels ratent à l’impression : leurs cloisons internes font déposer des gouttes que la buse heurte, et la peau s’ouvre. Une version corrigée est en cours d’essai.',
+      },
+      {
         titre: 'Premiers essais réels du PLA Aero',
         texte:
           'La tranche de profondeur s’est imprimée sans support : l’encoche et le logement de charnière se ferment proprement. Deux tranches pesées sortent 6 % sous le calcul, à 13,22 g et 3,71 g. Le débit de 0,6 est gardé. Ce sont des échantillons, l’avion lui-même n’est pas encore imprimé.',
