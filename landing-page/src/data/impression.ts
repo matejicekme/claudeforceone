@@ -26,8 +26,8 @@ export const lots: readonly LotImpression[] = [
       { nom: 'Verrière', nombre: 1, masse: 46.7, parois: 1, remplissage: 6 },
       { nom: 'Aile intérieure', nombre: 2, masse: 107.2, parois: 1, remplissage: 3 },
       { nom: 'Aile médiane', nombre: 2, masse: 88.4, parois: 1, remplissage: 3 },
-      { nom: 'Aile extérieure', nombre: 2, masse: 58.4, parois: 1, remplissage: 3 },
-      { nom: 'Saumon', nombre: 2, masse: 14, parois: 1, remplissage: 8 },
+      { nom: 'Aile extérieure', nombre: 2, masse: 59.8, parois: 1, remplissage: 3 },
+      { nom: 'Saumon', nombre: 2, masse: 12.3, parois: 1, remplissage: 8 },
       { nom: 'Aileron intérieur', nombre: 2, masse: 32.9, parois: 1, remplissage: 3 },
       { nom: 'Aileron médian', nombre: 2, masse: 28.1, parois: 1, remplissage: 3 },
       { nom: 'Aileron extérieur', nombre: 2, masse: 19.3, parois: 1, remplissage: 3 },
@@ -94,7 +94,5 @@ export const coupes: readonly Coupe[] = [
   { section: 'Jonc 4', usage: 'Tringle de profondeur, sans les embouts', nombre: 1, longueur: 261 },
   { section: 'Jonc 4', usage: 'Tringle de direction, sans les embouts', nombre: 1, longueur: 327 },
   { section: 'Jonc 4', usage: 'Pions de fuselage', nombre: 12, longueur: 22 },
-  { section: 'Jonc 4', usage: 'Pions des saumons', nombre: 2, longueur: 26 },
   { section: 'Jonc 4', usage: 'Broches entre panneaux d’aile', nombre: 4, longueur: 60 },
-  { section: 'Jonc 4', usage: 'Broches des saumons', nombre: 2, longueur: 30 },
 ]

@@ -18,7 +18,7 @@ Un avion RC de voltige de 1600 mm d'envergure, à imprimer en 3D.
 | [`instructions/`](instructions) | Manuel de montage en HTML, à [ouvrir en ligne](https://www.claudeforceone.com/manuel-de-montage.html) ou à télécharger pour le lire hors ligne |
 | [`landing-page/`](landing-page) | Code du site (React, TypeScript, Vite, three.js) |
 
-Avant d'imprimer, lire la [notice d'impression (PDF)](3MF/LIRE_EN_PREMIER_Notice_impression.pdf), puis régler le filament avec le [kit de calibration PLA Aero](3MF/0_Calibration_PLA_Aero) : quatre essais, environ 4 h et 32 g (estimations). Le même dossier contient trois essais courts, un saumon et un joint d'aile, à réussir avant les grandes pièces.
+Avant d'imprimer, lire la [notice d'impression (PDF)](3MF/LIRE_EN_PREMIER_Notice_impression.pdf), puis régler le filament avec le [kit de calibration PLA Aero](3MF/0_Calibration_PLA_Aero) : quatre essais, environ 4 h et 32 g (estimations). Le même dossier contient quatre essais courts, un saumon et les joints d'aile, à réussir avant les grandes pièces.
 
 ## Site
 

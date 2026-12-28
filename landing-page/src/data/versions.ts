@@ -19,7 +19,7 @@ export const versions: readonly Version[] = [
       {
         titre: 'Des ailes qui s’emboîtent',
         texte:
-          'Les panneaux se collaient bout à bout. Un tenon de 8 mm entre maintenant dans le panneau suivant, avec une broche en carbone à l’avant de chaque joint, saumon compris. De petits ergots clipsent les panneaux pendant le collage. Contrôlé au tranchage, pas encore imprimé. Masse calculée : 3,88 kg, centrage inchangé à 28,5 %.',
+          'Les panneaux et le saumon se collaient bout à bout. Un tenon de 8 mm entre maintenant dans la pièce suivante, et de petits ergots la clipsent pendant le collage. Une broche en carbone renforce les joints entre panneaux. Essayé en vrai sur deux pièces courtes, sauf le joint du saumon. Masse calculée : 3,88 kg, centrage inchangé à 28,5 %.',
       },
       {
         titre: 'Saumons refaits',
@@ -27,9 +27,9 @@ export const versions: readonly Version[] = [
           'Un premier saumon a raté : ses cloisons internes laissaient des gouttes que la buse heurtait, et la peau s’ouvrait. La nouvelle version n’a plus de cloisons.',
       },
       {
-        titre: 'Trois essais courts',
+        titre: 'Quatre essais courts',
         texte:
-          'À imprimer avant les grandes pièces : un morceau de saumon, puis un tenon et sa poche à assembler à blanc. Ils sont dans le dossier de calibration.',
+          'À imprimer avant les grandes pièces : un morceau de saumon, un tenon et sa poche à assembler à blanc, puis un bout d’aile à clipser dans le saumon. Ils sont dans le dossier de calibration.',
       },
       {
         titre: 'Fuselage mieux soutenu à l’impression',
@@ -42,7 +42,7 @@ export const versions: readonly Version[] = [
           'La buse heurtait légèrement une pièce d’essai pendant les déplacements rapides, sans abîmer la peau. En PLA Aero, ils passent de 1000 à 300 mm/s, avec une accélération réduite de moitié. Ces valeurs ne sont pas encore testées. Les fichiers 3MF ne changent pas.',
       },
     ],
-    aReimprimer: 'Les onze fichiers 01 à 08, 10, 11 et 12. Une même aile ne doit pas mélanger deux versions.',
+    aReimprimer: 'Les onze fichiers 01 à 08, 10, 11 et 12. Les 05 à 08 ont changé une seconde fois dans la journée, pour l’emboîtement du saumon. Une même aile ne doit pas mélanger deux versions.',
   },
   {
     date: '2026-12-27',
