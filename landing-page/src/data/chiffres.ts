@@ -7,15 +7,15 @@ export interface Chiffre {
 
 export const chiffres: readonly Chiffre[] = [
   { valeur: '1600', unite: 'mm', libelle: 'Envergure', note: 'Ailes démontables.' },
-  { valeur: '3,88', unite: 'kg', libelle: 'Masse prête à voler' },
-  { valeur: '49,6', unite: 'dm²', libelle: 'Surface alaire', note: 'Soit environ 78 g/dm².' },
+  { valeur: '3,90', unite: 'kg', libelle: 'Masse prête à voler' },
+  { valeur: '49,6', unite: 'dm²', libelle: 'Surface alaire', note: 'Soit environ 79 g/dm².' },
   { valeur: '10', libelle: 'Finesse maximale', note: 'Environ.' },
-  { valeur: '28,5', unite: '%', libelle: 'Centrage', note: 'De la corde moyenne.' },
-  { valeur: '7,9', unite: '%', libelle: 'Marge de stabilité', note: 'Environ. C’est vif pour un premier vol.' },
+  { valeur: '28,6', unite: '%', libelle: 'Centrage', note: 'De la corde moyenne.' },
+  { valeur: '7,8', unite: '%', libelle: 'Marge de stabilité', note: 'Environ. C’est vif pour un premier vol.' },
 ]
 
 export const poussee = {
-  poids: { grammes: 3880, affichage: '3880 g' },
+  poids: { grammes: 3900, affichage: '3900 g' },
   poussee: { grammes: 4714, affichage: '4714 g' },
   note: 'Poussée annoncée par le fabricant, en 6S avec une hélice 14x7. Soit environ 1,21 fois le poids.',
 }
