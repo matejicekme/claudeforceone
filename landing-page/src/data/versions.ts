@@ -14,6 +14,21 @@ export interface Version {
 /** De la plus récente à la plus ancienne. Chaque mise à jour du site, du modèle ou de la documentation ajoute ici son entrée. */
 export const versions: readonly Version[] = [
   {
+    date: '2026-12-28',
+    changements: [
+      {
+        titre: 'Premiers essais réels du PLA Aero',
+        texte:
+          'La tranche de profondeur s’est imprimée sans support : l’encoche et le logement de charnière se ferment proprement. Deux tranches pesées sortent 6 % sous le calcul, à 13,22 g et 3,71 g. Le débit de 0,6 est gardé. Ce sont des échantillons, l’avion lui-même n’est pas encore imprimé.',
+      },
+      {
+        titre: 'Guide de calibration complété',
+        texte:
+          'Il donne les poids mesurés, corrige les poids attendus et explique la fine fente visible sur le nez des gouvernes. Le premier panneau d’aile est attendu entre 90 et 105 g.',
+      },
+    ],
+  },
+  {
     date: '2026-12-27',
     changements: [
       {

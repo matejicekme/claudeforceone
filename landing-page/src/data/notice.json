@@ -14,7 +14,7 @@
     },
     {
       "titre": "Régler le PLA Aero et le trancheur",
-      "texte": "245 °C et débit 0,6 : la paroi pèse environ 0,73 g/cm³. Ailes, gouvernes et fuselage : 1 paroi, 0 couche pleine dessus et dessous, remplissage gyroïde. Aucun support en PLA Aero : des voiles internes portent les logements. Refuser toute réparation du maillage. Peser le premier panneau d'aile intérieur : environ 105 g attendus."
+      "texte": "245 °C et débit 0,6 : la paroi pèse environ 0,73 g/cm³. Ailes, gouvernes et fuselage : 1 paroi, 0 couche pleine dessus et dessous, remplissage gyroïde. Aucun support en PLA Aero : des voiles internes portent les logements. Refuser toute réparation du maillage. Peser le premier panneau d'aile intérieur : 90 à 105 g attendus, sans la bordure."
     },
     {
       "titre": "Imprimer les pneus en TPU 95A",
