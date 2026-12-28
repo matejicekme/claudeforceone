@@ -36,6 +36,11 @@ export const versions: readonly Version[] = [
         texte:
           'Les cloisons des tronçons 10, 11 et 12 sont corrigées. Il y a 21 languettes à couper avant collage, au lieu de 15.',
       },
+      {
+        titre: 'Préréglage d’impression à réimporter',
+        texte:
+          'La buse heurtait légèrement une pièce d’essai pendant les déplacements rapides, sans abîmer la peau. En PLA Aero, ils passent de 1000 à 300 mm/s, avec une accélération réduite de moitié. Ces valeurs ne sont pas encore testées. Les fichiers 3MF ne changent pas.',
+      },
     ],
     aReimprimer: 'Les onze fichiers 01 à 08, 10, 11 et 12. Une même aile ne doit pas mélanger deux versions.',
   },
